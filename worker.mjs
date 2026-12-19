@@ -1,3 +1,4 @@
+import { handleApi } from "./backend/api.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -202,6 +203,19 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // The site's own API (backend/api.mjs): deep reads, plans, payments,
+    // sign-in and the contact form. Answered before the assets layer so no
+    // /api path ever falls through to the exported 404 page.
+    const apiUrl = new URL(request.url);
+    if (apiUrl.pathname === "/api" || apiUrl.pathname.startsWith("/api/")) {
+      const apiResponse = await handleApi(request, env);
+      const apiHeaders = new Headers(apiResponse.headers);
+      apiHeaders.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+      apiHeaders.set("X-Content-Type-Options", "nosniff");
+      apiHeaders.set("Referrer-Policy", referrerPolicyFor(request.url));
+      if (env.SHIPSITE_ENVIRONMENT === "preview") apiHeaders.set("X-Robots-Tag", "noindex, nofollow");
+      return new Response(apiResponse.body, { status: apiResponse.status, statusText: apiResponse.statusText, headers: apiHeaders });
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

@@ -1,0 +1,91 @@
+{
+  "currency": "USD",
+  "entryOfferId": "starter-monthly",
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "paid": false,
+      "amountUsd": 0,
+      "interval": "none",
+      "runsWhere": "browser",
+      "deepReadsPerMonth": 0,
+      "readsIncluded": null,
+      "limits": {
+        "deepReadsPerMonth": 0,
+        "charactersPerDeepRead": 0
+      }
+    },
+    {
+      "id": "starter",
+      "name": "Deep Read",
+      "paid": true,
+      "amountUsd": 9,
+      "interval": "month",
+      "runsWhere": "server",
+      "deepReadsPerMonth": 40,
+      "readsIncluded": null,
+      "limits": {
+        "deepReadsPerMonth": 40,
+        "charactersPerDeepRead": 6000
+      }
+    },
+    {
+      "id": "starter-annual",
+      "name": "Deep Read (yearly)",
+      "paid": true,
+      "amountUsd": 90,
+      "interval": "year",
+      "runsWhere": "server",
+      "deepReadsPerMonth": 40,
+      "readsIncluded": null,
+      "limits": {
+        "deepReadsPerMonth": 40,
+        "charactersPerDeepRead": 6000
+      }
+    },
+    {
+      "id": "pro",
+      "name": "Deep Read Pro",
+      "paid": true,
+      "amountUsd": 19,
+      "interval": "month",
+      "runsWhere": "server",
+      "deepReadsPerMonth": 150,
+      "readsIncluded": null,
+      "limits": {
+        "deepReadsPerMonth": 150,
+        "charactersPerDeepRead": 12000
+      }
+    },
+    {
+      "id": "pro-annual",
+      "name": "Deep Read Pro (yearly)",
+      "paid": true,
+      "amountUsd": 190,
+      "interval": "year",
+      "runsWhere": "server",
+      "deepReadsPerMonth": 150,
+      "readsIncluded": null,
+      "limits": {
+        "deepReadsPerMonth": 150,
+        "charactersPerDeepRead": 12000
+      }
+    },
+    {
+      "id": "pack-5",
+      "name": "5 Deep Reads",
+      "paid": true,
+      "amountUsd": 6,
+      "interval": "once",
+      "runsWhere": "server",
+      "deepReadsPerMonth": null,
+      "readsIncluded": 5,
+      "limits": {
+        "deepReadsPerMonth": null,
+        "readsIncluded": 5,
+        "charactersPerDeepRead": 6000
+      }
+    }
+  ]
+}

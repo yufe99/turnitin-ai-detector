@@ -6,19 +6,84 @@
 // footer's own words. A component never writes a sentence inline.
 //
 // How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// (siteConfig.language) and passes `uiStringsFor(language)` to its "use
+// client" tool as a prop; the tool renders `t.someKey`. This module imports
+// nothing, so a client component that does import it ships only these
+// strings, never lib/site-config.json.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  // ---- chrome -------------------------------------------------------------
+  skipToTool: "Skip to the draft checker",
+  headerMenu: "Menu",
+  footerContact: "Contact",
+
+  // ---- the draft checker --------------------------------------------------
+  toolTitle: "Your draft",
+  toolTitleNote: "Stays on this device",
+  toolFieldLabel: "Paste your draft",
+  toolPlaceholder: "Paste your essay here — at least 25 words.",
+  toolWordCount: "{count} words",
+  toolClear: "Clear",
+  toolChooseFile: "Choose a .txt or .md file",
+  toolSample: "Load a sample draft",
+  toolSampleCredit: "Sample written for this demo. No third-party text.",
+  toolFileHint: "or drop one here",
+  toolFileDrop: "Drop it to read it",
+  toolStart: "Check my draft",
+  toolStartEmpty: "Paste at least 25 words",
+  toolWorking: "Reading your draft",
+  toolWorkingNote: "Scoring each paragraph for sentence rhythm, word choice and shape.",
+  toolRunNote: "See which paragraphs look most like AI, and why.",
+  toolPrivacy: "Signals are computed on this device. Nothing is uploaded for the free reading.",
+  toolAriaDraft: "Your draft, at least 25 words",
+  toolAriaFile: "Choose a .txt or .md file to read",
+
+  // ---- errors (each sits beside the control that caused it) ---------------
+  toolErrorShort: "Your draft needs at least 25 words. Paste a paragraph or two of the essay you want read.",
+  toolErrorEmpty: "That file has no text in it. Paste the draft into the box instead.",
+  toolErrorUnreadable: "That file could not be read as text. Paste the draft into the box instead.",
+  toolErrorTooBig: "That file is over {limit}. Paste the part of the draft you want read.",
+
+  // ---- the reading --------------------------------------------------------
+  resultWholeDraft: "Whole draft",
+  resultOfHundred: "of 100",
+  resultBandLow: "Few AI-writing signals",
+  resultBandMixed: "Mixed signals",
+  resultBandHigh: "Mostly AI-writing signals",
+  resultWords: "{words} words · {paragraphs} paragraphs",
+  resultWordsOne: "{words} words · 1 paragraph",
+  resultSignals: "Signals",
+  resultRevision: "Suggested revision",
+  resultParagraph: "Paragraph {n}",
+  resultEmptySignal: "No strong signal in this paragraph.",
+
+  // ---- contact form -------------------------------------------------------
+  contactName: "Your name",
+  contactEmail: "Your email, for the reply",
+  contactTopic: "What is this about",
+  contactTopicReading: "A reading of my draft",
+  contactTopicBilling: "Billing or a plan",
+  contactTopicPrivacy: "Privacy and my draft",
+  contactTopicOther: "Something else",
+  contactMessage: "Your message",
+  contactSubmit: "Send message",
+  contactSending: "Sending",
+  contactSent: "Stored. We reply to the email you gave, usually within two working days.",
+  contactFailed: "The message was not stored just now. Try again in a moment, or email us directly.",
+  contactNeedsBoth: "Add your email and a message before sending.",
+  contactPrivacy: "We use your email only to reply to this message.",
+
+  // ---- pricing ------------------------------------------------------------
+  planChoose: "Choose {plan}",
+  planBillingMonth: "Billed monthly",
+  planBillingYear: "Billed yearly",
+  planOneTime: "One-time pack",
+  planPerMonth: "/month",
+  planPerYear: "/year",
+  planOnce: "once",
+  plansPeriodMonth: "Monthly",
+  plansPeriodYear: "Yearly",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
@@ -28,8 +93,7 @@ export type UiStrings = Record<UiStringKey, string>;
  * for that market, not translated word for word: its examples, units and
  * genres are the ones its visitors know. A key left out shows the primary
  * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+const translations: Record<string, Partial<UiStrings>> = {};
 
 /** The strings of one language, the primary text filling any key it lacks. */
 export function uiStringsFor(language: string): UiStrings {
@@ -38,7 +102,7 @@ export function uiStringsFor(language: string): UiStrings {
   return { ...primary, ...own } as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
+/** Fill "{name}" slots: formatMessage(t.toolErrorTooBig, { limit: "2 MB" }). */
 export function formatMessage(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
 }

@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./frame-theme.css";
+@import "./site-chrome.css";
 
 /* This site's stylesheet. It is the site's own file: its engineer writes the
    look here (the :root colour, font, radius and motion values, the base
@@ -42,4 +43,493 @@
 
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
+}
+
+/* ---- buttons as links ---------------------------------------------------- */
+a.ss-primary,
+a.ss-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+a.ss-primary:hover {
+  color: var(--on-accent);
+}
+
+/* ---- page documents (inner pages) --------------------------------------- */
+.doc-head {
+  padding: 52px 0 30px;
+  display: grid;
+  gap: 0.7rem;
+}
+.doc-head h1 {
+  font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+  max-width: 26ch;
+}
+.doc-lede {
+  max-width: 64ch;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1.02rem;
+}
+.doc-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 0.5rem;
+}
+.doc-flow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  align-items: start;
+  padding-bottom: 64px;
+}
+.doc-flow > .doc-read {
+  grid-column: 1 / -1;
+  max-width: 72ch;
+}
+.doc-flow > .doc-lane {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 24px 24px 8px;
+}
+.doc-lane h2 {
+  font-size: 1.08rem;
+  margin: 0 0 0.7rem;
+}
+.doc-flow > .sec {
+  margin: 0;
+}
+.doc-flow > .sec h2 {
+  margin-top: 0;
+}
+.doc-split {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 44px;
+  align-items: start;
+  padding-bottom: 64px;
+}
+.doc-index {
+  position: sticky;
+  top: 84px;
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+}
+.doc-index p {
+  margin: 0 0 0.35rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.doc-index a {
+  display: block;
+  padding: 0.35rem 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.doc-index a:hover,
+.doc-index a:focus-visible {
+  color: var(--text);
+  text-decoration: underline;
+}
+.doc-read h2 {
+  font-size: 1.22rem;
+  margin: 2.1rem 0 0.6rem;
+}
+.doc-read h2:first-child {
+  margin-top: 0;
+}
+.doc-read p {
+  margin: 0 0 0.9rem;
+  color: var(--text-muted);
+}
+.doc-read .sec-items li p,
+.doc-read .sec-items li h3 {
+  color: var(--text-muted);
+}
+.doc-read .sec-items li h3 {
+  color: var(--text);
+}
+
+/* a ledger of rows: title on the left, the answer on the right */
+.ledger {
+  display: grid;
+  gap: 0;
+  padding-bottom: 64px;
+}
+.ledger-row {
+  display: grid;
+  grid-template-columns: minmax(160px, 260px) minmax(0, 1fr);
+  gap: 26px;
+  padding: 20px 0;
+  align-items: start;
+}
+.ledger-row:nth-child(odd) {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 20px 22px;
+}
+.ledger-row h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+.ledger-row p {
+  margin: 0 0 0.6rem;
+  max-width: 62ch;
+  color: var(--text-muted);
+}
+.ledger-row p:last-child {
+  margin-bottom: 0;
+}
+
+/* cards: refunds */
+.doc-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding-bottom: 64px;
+}
+.doc-card {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 24px 24px 10px;
+}
+.doc-card h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+}
+.doc-card p {
+  margin: 0 0 0.7rem;
+  color: var(--text-muted);
+}
+
+/* section bodies, steps, tables, FAQ (shared by every page) */
+.sec-items {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+.sec-items li h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1rem;
+}
+.sec-items li p {
+  margin: 0;
+  max-width: 66ch;
+  color: var(--text-muted);
+}
+.sec-steps {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  gap: 0.9rem;
+}
+.sec-steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0.7rem;
+}
+.sec-steps li::before {
+  content: counter(step);
+  font-family: var(--font-heading);
+  color: var(--accent);
+  font-weight: 700;
+}
+.sec-steps li h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1rem;
+  grid-column: 2;
+}
+.sec-steps li p {
+  margin: 0;
+  grid-column: 2;
+  max-width: 62ch;
+  color: var(--text-muted);
+}
+.ss-scroll {
+  margin-top: 1.1rem;
+  overflow-x: auto;
+}
+.ss-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.ss-scroll th,
+.ss-scroll td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.72rem 0.85rem;
+  border-bottom: 1px solid var(--hairline);
+}
+.ss-scroll th {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--surface-alt);
+}
+.ss-scroll tbody tr:last-child td {
+  border-bottom: 0;
+}
+.ss-scroll td:first-child,
+.ss-scroll th:first-child {
+  color: var(--text);
+}
+.updated {
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* FAQ */
+.faq {
+  margin-top: 1.1rem;
+  display: grid;
+  gap: 0.6rem;
+}
+.faq-item {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+}
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.15rem;
+  cursor: pointer;
+  font-weight: 700;
+  list-style: none;
+  min-height: 48px;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary:hover {
+  color: var(--accent);
+}
+.faq-item p {
+  margin: 0;
+  padding: 0 1.15rem 1.15rem;
+  max-width: 68ch;
+  color: var(--text-muted);
+}
+.faq-toggle {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  position: relative;
+}
+.faq-toggle::before,
+.faq-toggle::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+  left: 0;
+  top: 6px;
+  width: 14px;
+  height: 2px;
+}
+.faq-toggle::after {
+  transform: rotate(90deg);
+  transition: transform 0.18s ease;
+}
+.faq-item[open] .faq-toggle::after {
+  transform: rotate(0deg);
+}
+
+/* closing block */
+.closing {
+  padding: 40px 0 72px;
+  display: grid;
+  gap: 0.8rem;
+  justify-items: start;
+}
+.closing h2 {
+  margin: 0;
+}
+.closing p {
+  margin: 0;
+  max-width: 60ch;
+  color: var(--text-muted);
+}
+.closing-go {
+  min-height: 52px;
+}
+
+/* ---- pricing ------------------------------------------------------------ */
+.ladder {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding-bottom: 18px;
+}
+.ladder-card {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 22px 22px 20px;
+  display: grid;
+  align-content: start;
+  gap: 0.55rem;
+}
+.ladder-card.is-lead {
+  background: var(--surface-alt);
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.ladder-name {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.06rem;
+  font-weight: 600;
+}
+.ladder-amount {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 2.15rem;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.ladder-amount span {
+  font-size: 0.95rem;
+  font-weight: 400;
+  font-family: var(--font-body);
+  color: var(--text-muted);
+  margin-left: 0.3rem;
+}
+.ladder-gives {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+.ladder-spec {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+/* ---- contact form ------------------------------------------------------- */
+.contact-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+  padding-bottom: 56px;
+}
+.contact-form {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 26px;
+  display: grid;
+  gap: 1rem;
+}
+.contact-form h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+.form-row {
+  display: grid;
+  gap: 0.35rem;
+}
+.form-row label {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  background: #0b2624;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  min-height: 48px;
+}
+.form-row textarea {
+  min-height: 190px;
+  resize: vertical;
+}
+.form-row input:focus-visible,
+.form-row select:focus-visible,
+.form-row textarea:focus-visible {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.form-row select {
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--text-muted) 50%),
+    linear-gradient(135deg, var(--text-muted) 50%, transparent 50%);
+  background-position: calc(100% - 20px) 21px, calc(100% - 14px) 21px;
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+}
+.form-status {
+  margin: 0;
+  min-height: 1.2rem;
+  font-size: 0.92rem;
+  color: var(--secondary);
+}
+.form-status[data-state="error"] {
+  color: #ffb4a2;
+}
+.form-note {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+.contact-side {
+  display: grid;
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .ladder {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contact-wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .doc-split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  .doc-index {
+    position: static;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    overflow-x: auto;
+    gap: 1rem;
+    padding-bottom: 0.4rem;
+  }
+  .doc-index p {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .doc-flow,
+  .doc-cards,
+  .ladder {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ledger-row,
+  .ledger-row:nth-child(odd) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+  .contact-form {
+    padding: 20px;
+  }
 }
