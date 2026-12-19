@@ -1,0 +1,169 @@
+{
+  "title": "AI Detector terms: readings, limits and independence",
+  "description": "The rules for using AI Detector: what a reading means, where academic misconduct begins, who owns your draft, and why the site is independent.",
+  "h1": "Terms of use",
+  "heroText": "These terms cover the free reading in your browser and the paid cloud deep read, and they set out what a result is worth. The site measures patterns in your text. It does not decide who wrote it, and you stay responsible for what you submit.",
+  "ctas": [
+    {
+      "label": "Read a draft before you submit it",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "two-services",
+      "title": "The two services",
+      "body": "AI Detector returns a 0 to 100 reading for a draft you paste or drop. The free reading runs in your browser and the cloud deep read on our server, and [where each one runs](/privacy/) is on the privacy page."
+    },
+    {
+      "id": "reading-is-estimate",
+      "title": "A reading is an estimate",
+      "body": "The score comes from patterns in the text, not from a record of how it was written. Detection accuracy changes with the subject, the language and the amount of editing, so a wrong call is possible.",
+      "items": [
+        {
+          "title": "False positives",
+          "body": "A paragraph you wrote yourself can come back flagged. That is a false positive on your human writing, and it says something about the shape of the sentences, not about you."
+        },
+        {
+          "title": "Read the signals",
+          "body": "The signals behind a flagged paragraph show what pushed the score up, so a revision can start from the sentence that caused it."
+        },
+        {
+          "title": "Keep your drafts",
+          "body": "If an institution questions your work, an explanation letter built from drafts and notes is more useful than any score."
+        }
+      ]
+    },
+    {
+      "id": "use-it-honestly",
+      "title": "Use it honestly",
+      "body": "The site is for checking your own writing before you submit it, not for disguising text that was generated for you. Academic integrity is the point: passing off machine-written work as your own is academic misconduct at most institutions.",
+      "items": [
+        {
+          "title": "Academic integrity",
+          "body": "A reading you can see before you submit is a reason to revise. It is not a permission slip."
+        },
+        {
+          "title": "Human writing",
+          "body": "Text you wrote yourself is what the tool is built to read, and a low score on your own paragraph is the ordinary result."
+        },
+        {
+          "title": "No ghostwriting",
+          "body": "The site suggests one revision for a paragraph. It does not produce a submission for you."
+        }
+      ]
+    },
+    {
+      "id": "your-work",
+      "title": "Your work stays yours",
+      "body": "You keep the rights to your draft and to every revision you write, and the site claims none of them.",
+      "items": [
+        {
+          "title": "No guarantee",
+          "body": "No reading promises what an institution's check will say, and the site is not responsible for a grade or an admission decision."
+        },
+        {
+          "title": "Your call",
+          "body": "What you submit, and how you describe the way it was written, stays your decision."
+        }
+      ]
+    },
+    {
+      "id": "plans-and-payment",
+      "title": "Plans and payment",
+      "body": "Cloud deep reads are sold by plan, and the plans and their prices are on the [pricing page](/pricing/). Cancelling, what stays usable after a plan ends and refunds are covered on the [refund page](/refund/)."
+    },
+    {
+      "id": "independence",
+      "title": "Independence",
+      "body": "AI Detector is an independent site run by its owner. It is not affiliated with Turnitin, with the company behind it, or with any other brand named here, and no brand endorses or sponsors the site; a name appears only to say what the tool is for, checking a draft before a Turnitin submission."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "The terms are updated when the product changes, and the version on this page is the one that applies."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a high score mean my work will fail a Turnitin check?",
+      "answer": "No. Your institution runs its own check on its own system, and no outside score predicts what it will say. A high reading is a reason to revise the flagged paragraphs and to keep the drafts behind them."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. The free reading costs nothing, needs no account and has no count. Cloud deep reads are sold only, in the plans on the [pricing page](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/terms/#webpage",
+        "url": "https://site.example/terms/",
+        "name": "AI Detector terms: readings, limits and independence",
+        "description": "The rules for using AI Detector: what a reading means, where academic misconduct begins, who owns your draft, and why the site is independent.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/terms/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of use",
+            "item": "https://site.example/terms/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/terms/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does a high score mean my work will fail a Turnitin check?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Your institution runs its own check on its own system, and no outside score predicts what it will say. A high reading is a reason to revise the flagged paragraphs and to keep the drafts behind them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a free plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The free reading costs nothing, needs no account and has no count. Cloud deep reads are sold only, in the plans on the pricing page."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

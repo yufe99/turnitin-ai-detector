@@ -1,0 +1,16 @@
+{
+  "name": "AI Detector",
+  "short_name": "AI Detector",
+  "description": "Paste your essay for a free paragraph-by-paragraph AI-writing reading in your browser: the signals behind each flag, what to fix, and how it differs from Turnitin.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0e2b28",
+  "theme_color": "#0e2b28",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

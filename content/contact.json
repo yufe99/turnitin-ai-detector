@@ -1,0 +1,134 @@
+{
+  "title": "AI Detector contact: readings, bugs and billing",
+  "description": "Write to AI Detector through the form on this page about a reading that looks wrong, a missing feature, a billing question or a deletion request, and what to include.",
+  "h1": "Contact",
+  "heroText": "The form on this page reaches the person who runs AI Detector. Say what happened, include the details below, and the message can be acted on without a second round.",
+  "ctas": [
+    {
+      "label": "Run a free draft check",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "",
+      "items": [
+        {
+          "title": "A reading that looks wrong",
+          "body": "A paragraph you wrote yourself that comes back flagged is the most useful report you can send. It is how a false positive gets found."
+        },
+        {
+          "title": "A missing feature or a fault",
+          "body": "A file that will not open, a .md draft that loses its headings, a reading that stops partway through."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "A charge, a renewal, a plan you want to stop. The [refund page](/refund/) answers most of these already."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "One cloud deep read or a whole account. The [privacy page](/privacy/) says what is kept and what is not."
+        },
+        {
+          "title": "A question about the tool",
+          "body": "How a paragraph's reading is made, or what the paid read adds. The [pricing page](/pricing/) lists what each plan includes."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "",
+      "items": [
+        {
+          "title": "For a wrong reading",
+          "body": "The text you checked, the score you expected and the score you got. Paste the one paragraph rather than a whole document."
+        },
+        {
+          "title": "For billing",
+          "body": "The email you paid with, the date of the charge and the plan's name."
+        },
+        {
+          "title": "For a removal",
+          "body": "The email you paid with and which deep reads should go."
+        },
+        {
+          "title": "For a feature you want",
+          "body": "What you were trying to do and what the tool did instead, in one sentence."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-do",
+      "title": "What this site cannot help with",
+      "body": "AI Detector cannot say how your school or publisher will read your work, cannot write or rewrite a submission, and cannot argue a misconduct case for you. Those calls belong to the institution, and the [terms of use](/terms/) explain why a reading is not one of them."
+    },
+    {
+      "id": "how-a-message-is-handled",
+      "title": "How a message is handled",
+      "body": "Messages are read in the order they arrive and answered by the person who runs the site. A failed cloud deep read or a charge question is the quickest to settle, because both leave a record that can be checked."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/contact/#webpage",
+        "url": "https://site.example/contact/",
+        "name": "AI Detector contact: readings, bugs and billing",
+        "description": "Write to AI Detector through the form on this page about a reading that looks wrong, a missing feature, a billing question or a deletion request, and what to include.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "ContactPage",
+        "@id": "https://site.example/contact/#contactpage",
+        "url": "https://site.example/contact/",
+        "name": "Contact AI Detector",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/contact/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

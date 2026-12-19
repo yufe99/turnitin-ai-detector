@@ -1,0 +1,13 @@
+{
+  "available": [
+    "/images/reading-moment.png",
+    "/images/vision-manifest.json",
+    "/images/entities/free.svg",
+    "/images/entities/starter.svg",
+    "/images/entities/starter-annual.svg",
+    "/images/entities/pro.svg",
+    "/images/entities/pro-annual.svg",
+    "/images/entities/pack-5.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,230 @@
+{
+  "title": "Turnitin AI Detector Price: Free Check and Deep Reads",
+  "description": "Turnitin AI detector pricing: the free draft check in your browser next to the paid deep reads — what each plan carries, how it is billed and how to cancel.",
+  "h1": "AI Detector pricing: a free check and paid deep reads",
+  "heroText": "These plans are for students who have already used the free reading and want a stronger one on the same draft. The free reading stays on your own device; the paid plans add deep reads, and each card below states what it carries, what it costs and how it is billed.",
+  "ctas": [
+    {
+      "label": "Run the free reading",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Get Deep Read",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "starter",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Deep Read yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "starter-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Deep Read Pro",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Deep Read Pro yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy 5 deep reads",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pack-5",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "The plans",
+      "body": "One free plan and five paid ones. Each card states what you get for the money, and the table below compares what changes between them.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "The reading on your own device, in this browser: no sign-in, no count and no upload. Nothing to pay, and nothing to cancel."
+        },
+        {
+          "title": "Deep Read (recommended)",
+          "body": "For one draft you keep revising: 40 deep reads a month, billed $9 a month. Each read returns a reading for the whole draft and for each paragraph, with the two or three signals behind each paragraph."
+        },
+        {
+          "title": "Deep Read (yearly)",
+          "body": "The same 40 a month, billed $90 once a year. Suits a project that runs across several deadlines."
+        },
+        {
+          "title": "Deep Read Pro",
+          "body": "For a dissertation or a term with several essays: 150 deep reads a month, billed $19 a month."
+        },
+        {
+          "title": "Deep Read Pro (yearly)",
+          "body": "The same 150 a month, billed $190 once a year, for a long document you will read again after every revision."
+        },
+        {
+          "title": "5 Deep Reads",
+          "body": "For a single deadline: 5 deep reads, billed $6 once. They never expire, so you can spend them over months."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What changes between the plans",
+      "body": "The differences that decide which plan you need. Payment is taken by our checkout provider at the price shown, once you confirm.",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": [
+          "Plan",
+          "Where the reading runs",
+          "Unused reads",
+          "Account"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "Your browser",
+              "Nothing is stored",
+              "Not needed"
+            ],
+            "status": "working",
+            "recordKey": "free",
+            "observedAt": "2026-12-19"
+          },
+          {
+            "cells": [
+              "Deep Read",
+              "Our server",
+              "Reset each month",
+              "Created with your purchase"
+            ],
+            "status": "working",
+            "recordKey": "starter",
+            "observedAt": "2026-12-19"
+          },
+          {
+            "cells": [
+              "Deep Read (yearly)",
+              "Our server",
+              "Reset each month",
+              "Created with your purchase"
+            ],
+            "status": "working",
+            "recordKey": "starter-annual",
+            "observedAt": "2026-12-19"
+          },
+          {
+            "cells": [
+              "Deep Read Pro",
+              "Our server",
+              "Reset each month",
+              "Created with your purchase"
+            ],
+            "status": "working",
+            "recordKey": "pro",
+            "observedAt": "2026-12-19"
+          },
+          {
+            "cells": [
+              "Deep Read Pro (yearly)",
+              "Our server",
+              "Reset each month",
+              "Created with your purchase"
+            ],
+            "status": "working",
+            "recordKey": "pro-annual",
+            "observedAt": "2026-12-19"
+          },
+          {
+            "cells": [
+              "5 Deep Reads",
+              "Our server",
+              "Never expire",
+              "Created with your purchase"
+            ],
+            "status": "working",
+            "recordKey": "pack-5",
+            "observedAt": "2026-12-19"
+          }
+        ],
+        "lastCheckedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Four questions about paying, cancelling and getting money back."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I cancel at any time?",
+      "answer": "Yes. Cancelling stops the next charge, and the deep reads you have left stay available until the end of the period you already paid for. Nothing else is needed."
+    },
+    {
+      "question": "How do refunds work?",
+      "answer": "The [refund page](/refund/) states when a purchase can be refunded. If a deep read fails or a charge looks wrong, write through the [contact page](/contact/) with the email you paid with and the date of the order."
+    },
+    {
+      "question": "What happens when this month's reads run out?",
+      "answer": "You can buy the 5-pack or move up to Deep Read Pro, and the free browser reading keeps working either way. Your plan does not change on its own."
+    },
+    {
+      "question": "Is there a free trial of the deep read?",
+      "answer": "No. The deep read is sold only, with no trial and no free credit. The free part of the site is the reading on your own device, which needs no account."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I cancel at any time?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Cancelling stops the next charge, and the deep reads you have left stay available until the end of the period you already paid for."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do refunds work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The refund page states when a purchase can be refunded. If a deep read fails or a charge looks wrong, write through the contact page with the email you paid with and the date of the order."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens when this month's reads run out?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can buy the 5-pack or move up to Deep Read Pro, and the free browser reading keeps working either way. Your plan does not change on its own."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a free trial of the deep read?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The deep read is sold only, with no trial and no free credit. The free part of the site is the reading on your own device, which needs no account."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "title": "AI Detector privacy: what happens to your draft",
+  "description": "What AI Detector does with a draft: the free reading stays in your browser, a cloud deep read is sent to our server, and how to have it deleted.",
+  "h1": "Privacy: where your draft goes",
+  "heroText": "AI Detector reads a draft two ways, and the two treat your text differently. The free reading is made by your browser on your own device, so the file is never uploaded. A cloud deep read is the paid service, and it sends the draft to our server.",
+  "ctas": [
+    {
+      "label": "Check a draft in your browser",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "on-your-device",
+      "title": "On your own device",
+      "body": "The free reading is made by your browser as you paste or drop a .txt or .md file.",
+      "items": [
+        {
+          "title": "No account",
+          "body": "The free reading asks for no sign-up, no email address and no payment."
+        },
+        {
+          "title": "No count",
+          "body": "There is no daily limit on the free reading, and nothing tracks how many times you use it."
+        },
+        {
+          "title": "No copy on our side",
+          "body": "The site's server never receives the file, so there is no draft of yours in our storage to lose."
+        }
+      ]
+    },
+    {
+      "id": "on-our-server",
+      "title": "What a deep read sends",
+      "body": "A cloud deep read sends the draft to our server, where a stronger model reads the whole piece with the paragraphs in view.",
+      "items": [
+        {
+          "title": "What goes",
+          "body": "The draft text you choose to check. The page tells you before it is sent."
+        },
+        {
+          "title": "What comes back",
+          "body": "A reading for each paragraph, the two or three signals behind it and one suggested revision."
+        },
+        {
+          "title": "What is kept",
+          "body": "The deep read stays in your account so a later draft can be compared with the earlier one."
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "title": "Payments and accounts",
+      "body": "An account is created by the first cloud deep read you buy, and card details go to the payment provider while the site receives the plan, its billing period and the email used at checkout ([plans and prices](/pricing/))."
+    },
+    {
+      "id": "what-we-do-not-collect",
+      "title": "What we do not collect",
+      "body": "The [terms of use](/terms/) set out what the site asks of you; this is the list of what it never asks for.",
+      "items": [
+        {
+          "title": "No phone number",
+          "body": "The site never asks for a phone number or a postal address."
+        },
+        {
+          "title": "No sale",
+          "body": "Draft text is not sold, rented or shared with advertisers."
+        },
+        {
+          "title": "No profile",
+          "body": "Your reading is not matched to an advertising profile or to a third-party list."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my draft used to train an AI model?",
+      "answer": "No. A draft sent for a cloud deep read is read to produce your result. It is not used to train models and it is not sold."
+    },
+    {
+      "question": "How do I delete a deep read or close my account?",
+      "answer": "Write through the [contact page](/contact/) from the email you paid with, and say whether you want one deep read removed or the whole account closed. Requests are handled in the order they arrive."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/privacy/#webpage",
+        "url": "https://site.example/privacy/",
+        "name": "AI Detector privacy: what happens to your draft",
+        "description": "What AI Detector does with a draft: the free reading stays in your browser, a cloud deep read is sent to our server, and how to have it deleted.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/privacy/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy",
+            "item": "https://site.example/privacy/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/privacy/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is my draft used to train an AI model?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A draft sent for a cloud deep read is read to produce your result. It is not used to train models and it is not sold."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I delete a deep read or close my account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write through the contact page from the email you paid with, and say whether you want one deep read removed or the whole account closed. Requests are handled in the order they arrive."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

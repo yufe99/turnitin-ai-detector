@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19T16:51:54.202Z",
+  "assets": {
+    "/images/reading-moment.png": {
+      "path": "/images/reading-moment.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Close-up of two hands holding a teal highlighter over an open textbook page of dense printed text and formulas, with an orange sticky note and handwritten marginalia; a second hand rests at lower righ",
+      "subjectTags": [
+        "hands",
+        "highlighter",
+        "textbook",
+        "studying",
+        "marginalia",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-19T16:51:54.202Z",
+      "sourceEtag": "4a1fa524b0ef91ab48c297677c874277"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-19T16:51:54.202Z"
+  }
+}

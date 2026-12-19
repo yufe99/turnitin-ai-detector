@@ -1,0 +1,131 @@
+{
+  "title": "AI Detector cookies and browser storage",
+  "description": "Which cookies AI Detector sets, what the free reading stores in your browser, what the site never sets, and how to clear or block cookies without losing the tool.",
+  "h1": "Cookies",
+  "heroText": "The free reading needs no cookie at all. This page lists the one a paid account uses, what is counted, and what is never set; [where each reading runs](/privacy/) is on the privacy page.",
+  "ctas": [
+    {
+      "label": "Run a free draft check",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "free-reading",
+      "title": "The free reading",
+      "body": "A draft is read inside the page you opened, and that needs no cookie. Nothing about the draft is stored in your browser for the site to pick up later."
+    },
+    {
+      "id": "sign-in",
+      "title": "The sign-in cookie",
+      "body": "Buying a cloud deep read ([plans and prices](/pricing/)) creates an account, and a cookie keeps that account open between visits so your earlier reads are where you left them. The cookie holds a session identifier, never your draft."
+    },
+    {
+      "id": "measurement",
+      "title": "Visit counting",
+      "body": "The site counts visits to its pages so the owner can see which parts of it get used. The count is a total, not a profile, and it is not matched to a draft."
+    },
+    {
+      "id": "not-set-here",
+      "title": "What is not set here",
+      "body": "The site asks for no permission to follow you, because there is nothing to follow.",
+      "items": [
+        {
+          "title": "No advertising cookies",
+          "body": "Nothing here follows you to other websites or builds an advertising profile."
+        },
+        {
+          "title": "No sale of data",
+          "body": "Visit counts are not sold or handed to a data broker."
+        }
+      ]
+    },
+    {
+      "id": "clearing",
+      "title": "Clearing and blocking",
+      "body": "Every browser can clear cookies or block them for one site, and blocking them costs you the sign-in only. If a sign-in keeps failing after you clear them, write through the [contact page](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a cookie?",
+      "answer": "A cookie is a small file a site asks your browser to keep. One kind holds a session, so a site knows you are signed in; another kind follows you across sites. This site sets the first kind."
+    },
+    {
+      "question": "Does the free reading work in a private window?",
+      "answer": "Yes. The reading is made in the page itself. A paid account's sign-in ends when the private window closes, so sign in again in the next one."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/cookies/#webpage",
+        "url": "https://site.example/cookies/",
+        "name": "AI Detector cookies and browser storage",
+        "description": "Which cookies AI Detector sets, what the free reading stores in your browser, what the site never sets, and how to clear or block cookies without losing the tool.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/cookies/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cookies",
+            "item": "https://site.example/cookies/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/cookies/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a cookie?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A cookie is a small file a site asks your browser to keep. One kind holds a session, so a site knows you are signed in; another kind follows you across sites. This site sets the first kind."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the free reading work in a private window?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The reading is made in the page itself. A paid account's sign-in ends when the private window closes, so sign in again in the next one."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

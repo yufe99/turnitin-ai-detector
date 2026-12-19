@@ -1,0 +1,995 @@
+{
+  "title": "AI Detector — Free Draft Check Before You Submit",
+  "description": "Paste your essay for a free paragraph-by-paragraph AI-writing reading in your browser: the signals behind each flag, what to fix, and how it differs from Turnitin.",
+  "brandName": "AI Detector",
+  "domain": "turnitin-ai-detector.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Turnitin AI Detector: Free Per-Paragraph Draft Check",
+    "description": "Turnitin AI detector check: paste your essay and get a 0–100 AI-writing reading for the whole text and every paragraph. Free in your browser, no sign-in.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Home",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "f7465a3984ff0db6deebb810110e7c934ebef46e5f4309e936ce70659cb1e4fa",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:2ab256b36dee5d54c4e5e8a73045587d90d0438c849b1577a96bea29f9e181ec",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Turnitin AI Detector Price: Free Check and Deep Reads",
+    "description": "Turnitin AI detector pricing: the free draft check in your browser next to the paid deep reads — what each plan carries, how it is billed and how to cancel.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "70198bc471593b970423e041a4fdf036d8b1c6f0a5bc1456970fc6e005cddb2a",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:269fb85dfb191a19c0ca69d04c552c707ee45d6030f2b08aa938ab4eea433469",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "AI Detector privacy: what happens to your draft",
+    "description": "What AI Detector does with a draft: the free reading stays in your browser, a cloud deep read is sent to our server, and how to have it deleted.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "AI Detector privacy: what happens to your draft",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "4e9977e4fc1a9bc9450a9462063bae1c95dec3a143b9e33f6b9523c80a6c9653",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:005bc83d98f05aabd02b56820a4e8298f9d8ea33c79d359119c294acfe58a8bc",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "AI Detector terms: readings, limits and independence",
+    "description": "The rules for using AI Detector: what a reading means, where academic misconduct begins, who owns your draft, and why the site is independent.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "AI Detector terms: readings, limits and independence",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "dbe8486dc09cd0ca6070b5dcb999afda5212f0110011033cc581d74485be10c0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8fc45343f427ce7f60afdad3c4e15546e5c0013a31e3651b9dfd34fdb1b30ab4",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "AI Detector cookies and browser storage",
+    "description": "Which cookies AI Detector sets, what the free reading stores in your browser, what the site never sets, and how to clear or block cookies without losing the tool.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "AI Detector cookies and browser storage",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "2a7cf6ded7a5f6e72aaebf4a9977a9fa04a16df035059b2338212edf9638385a",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f46c45f4a5b77fd103bd7ed3028ee8271bbe75f59c53830fd4ed2bec3b93e577",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "AI Detector refunds and cancelling a plan",
+    "description": "How billing works at AI Detector: cancel any time, keep the deep reads you paid for to the end of the period, and what a refund does and does not cover.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "AI Detector refunds and cancelling a plan",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "9d89c8d231835e5e84d1ebcd301d9f76f4fb215dc94c291accdbe1420847eb87",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:e07b4381e00e22e9d3a7fb6d9949c821d90afe823f7ccf89fc8702461065e852",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "AI Detector contact: readings, bugs and billing",
+    "description": "Write to AI Detector through the form on this page about a reading that looks wrong, a missing feature, a billing question or a deletion request, and what to include.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "AI Detector contact: readings, bugs and billing",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a2cd258fc863e435431b71ab5dbe173dfa3bdd697d01c7c833ff568631451097",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:20bd8e89acc3529f673df6cdf831315b4adc8c5281102777a305a0ad8690d329",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  }
+],
+  "nav": [
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#0e2b28",
+  "surface": "#173f3a",
+  "text": "#f3f7f4",
+  "accent": "#f6c445",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "a reading desk: the working tool on a deep field, and every",
+  "navigationModel": "one flat header row — square mark and wordmark on the left,",
+  "heroComposition": "one compact H1 on the content edge and, directly under it, o",
+  "radiusFamily": "near-square: 4px on fields and buttons, 8px on the tool card",
+  "buttonGeometry": "flat rectangles 52px tall with 4px corners; the primary is a",
+  "surfaceTreatment": "flat fills one tone step apart: deep pine ground, a raised c",
+  "backgroundTexture": "none; the only graphic language is the margin annotation bar",
+  "dataDisplay": "every reading is written as a plain figure with its scale ('",
+  "iconLanguage": "almost none: one mark in the header, one small file glyph in",
+  "sectionSequence": [
+    "tool",
+    "how-the-check-runs",
+    "reading-the-paragraphs",
+    "why-the-numbers-differ",
+    "what-it-cannot-do",
+    "questions-before-you-submit",
+    "back-to-the-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "the highlighter lands: when a reading arrives, one solid amb",
+    "the paragraph bars fill from the left, 180ms each, staggered",
+    "the result block settles in place with a 6px rise and a fade"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#0e2b28",
+    "surface": "#173f3a",
+    "text": "#f3f7f4",
+    "accent": "#f6c445",
+    "secondary": "#8fd3bd",
+    "gradient": {
+      "angle": 180,
+      "from": "#2a3d2b",
+      "to": "#545931"
+    },
+    "font": "'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "headingFont": "'Literata', Georgia, serif"
+  },
+  "variantDefaults": {
+    "hero": "one compact H1 at display size on the content edge, never ce",
+    "tool": "one bounded card on the raised surface: the input area and i",
+    "cards": "plain blocks on the ground — a small heading over one senten",
+    "steps": "the number sits in the margin in the heading face at the sma",
+    "faq": "questions in the heading face at medium weight, answers in b",
+    "table": "one rule under the header row and one under each row, the re",
+    "footer": "a darker pine band with the links in two groups and one line",
+    "prose": "the section's heading in the margin column, its body on the",
+    "actions": "one quiet line of text in the tool's own verb, underlined, p"
+  },
+  "aestheticDirection": "margin ledger — a deep pine reading desk where an amber high",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.05,
+      "section": 1.1
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 1,
+      "distance": 1,
+      "ease": "cubic-bezier(0.22,0.61,0.36,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "The paragraph, not the percentage.",
+    "lede": "Paste a draft and get a 0–100 AI-writing reading for each paragraph, with the signals behind every score."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav",
+        "label": "mark, wordmark, three links, one amber check button"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact H1 on the content edge; the tool card sits direc",
+        "emphasis": "lead",
+        "motion": "no entrance animation; the card is painted with the first fr"
+      },
+      {
+        "type": "tool",
+        "variant": "one large card: paste box and file line on the left, a bare",
+        "label": "Check my draft",
+        "capability": "draft-reading"
+      },
+      {
+        "type": "steps",
+        "variant": "four numbered steps, the number in the margin, the words on",
+        "source": "tool"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "annotation entries: a small heading over one sentence, no bo",
+                "source": "reading"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "annotation entries set the same way as the facing column",
+                "source": "difference"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "variant": "the same entries, two per row on desktop",
+        "source": "limits"
+      },
+      {
+        "type": "faq",
+        "variant": "questions in the heading face at medium weight, answers in b",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "one quiet closing line in the tool's own verb, pointing back"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "label": "mark, wordmark, three links, one amber check button"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact H1 on the content edge; the tool card sits direc",
+          "emphasis": "lead",
+          "motion": "no entrance animation"
+        },
+        {
+          "type": "tool",
+          "variant": "one large card: paste box and file line on the left, a bare",
+          "label": "Check my draft",
+          "capability": "draft-reading"
+        },
+        {
+          "type": "steps",
+          "variant": "four numbered steps, number in the margin",
+          "source": "tool"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "annotation entries, facing column left",
+                  "source": "reading"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "annotation entries, facing column right",
+                  "source": "difference"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "annotation entries, two per row on desktop",
+          "source": "limits"
+        },
+        {
+          "type": "faq",
+          "variant": "space-separated questions and answers",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "one closing line in the tool's own verb, linking to the tool"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page's H1 and one sentence of orientation on the content",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "four plan cards standing side by side: Free (shared, shown o",
+          "source": "plans",
+          "label": "Choose a plan"
+        },
+        {
+          "type": "table",
+          "variant": "a four-column table of where the reading runs, unused reads",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "variant": "four billing questions, space-separated",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page's H1 and one sentence, with the message form direct",
+          "emphasis": "lead"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "a short section with its heading on the margin",
+              "source": "what-to-write-about"
+            },
+            {
+              "type": "prose",
+              "variant": "a short section with its heading on the margin",
+              "source": "what-to-include"
+            },
+            {
+              "type": "prose",
+              "variant": "a short section with its heading on the margin",
+              "source": "what-we-cannot-do"
+            },
+            {
+              "type": "prose",
+              "variant": "a short section with its heading on the margin",
+              "source": "how-a-message-is-handled"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "legal section: heading on the margin, body on the reading co",
+              "source": "on-your-device"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "on-our-server"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "payments"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "what-we-do-not-collect"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "two-services"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "reading-is-estimate"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "use-it-honestly"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "your-work"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "plans-and-payment"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "independence"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "changes"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "free-reading"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "sign-in"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "measurement"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "not-set-here"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "clearing"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "cancelling"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "packs"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "failed-reads"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "not-refundable"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "moving-between-plans"
+            },
+            {
+              "type": "prose",
+              "variant": "legal section",
+              "source": "how-a-refund-arrives"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "draft-reading",
+    "title": "Per-paragraph AI-writing reading",
+    "jtbd": "Reads a pasted or dropped .txt/.md draft in the browser and returns a 0–100 AI-writing reading for the whole draft and for each paragraph, with the two or three signals behind each paragraph and one suggested revision.",
+    "inputs": [
+      {
+        "id": "draft",
+        "kind": "text",
+        "label": "Paste your draft",
+        "placeholder": "Paste your essay here, or drop a .txt or .md file into this box.",
+        "required": true,
+        "multiline": true
+      }
+    ],
+    "output": {
+      "label": "The reading",
+      "description": "A whole-draft figure written as N of 100, then one block per paragraph: Paragraph N, its own N of 100, a Signals line naming two or three of Connective density, Sentence-length uniformity and List-and"
+    },
+    "acceptance": [
+      {
+        "id": "three-paragraphs",
+        "given": {
+          "draft": "The library stayed open until eleven on Tuesday, and the heating failed twice while four of us kept working at the far table.\n\nHowever, it is important to note that the various factors which play a role in this complex and multifaceted issue continue to develop, and further research is necessary in order to address the many challenges that remain in this area.\n\nI counted forty one people at the meeting and two of them told me the later hours helped them finish their coursework on time this term."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "of 100"
+          },
+          {
+            "kind": "contains",
+            "value": "Paragraph 1"
+          },
+          {
+            "kind": "contains",
+            "value": "Paragraph 3"
+          },
+          {
+            "kind": "contains",
+            "value": "Signals"
+          },
+          {
+            "kind": "contains",
+            "value": "Suggested revision"
+          }
+        ]
+      },
+      {
+        "id": "one-paragraph",
+        "given": {
+          "draft": "The library stayed open until eleven on Tuesday, and the heating failed twice while four of us kept working at the far table, which is why I counted the radiators in the room and found that only three of the nine were warm enough to notice."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Paragraph 1"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Paragraph 2"
+          },
+          {
+            "kind": "contains",
+            "value": "of 100"
+          }
+        ]
+      },
+      {
+        "id": "too-short",
+        "given": {
+          "draft": "Two words only."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "at least 25 words"
+          }
+        ],
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The draft is read in this browser tab by a script the page loads; it is never uploaded and nothing is kept after the tab closes."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Reads a pasted or dropped .txt/.md draft in the browser and returns a 0–100 AI-writing reading for the whole draft and for each paragraph, with the two or three signals behind each paragraph and one suggested revision."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","live_payment_keys"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "ce311d8ccecc64a8aae1b34e3746adbff23fa2d8e41a4366ab16e4b8954f4108",
+  "assetPlan": [
+  {
+    "path": "/images/reading-moment.png",
+    "subject": "A student's hands and a yellow highlighter over a printed essay marked with notes in the margin",
+    "purpose": "",
+    "alt": "Two hands holding a highlighter over a printed essay, one paragraph already marked and notes written in the margin",
+    "source": "https://images.pexels.com/photos/6958536/pexels-photo-6958536.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/person-using-blue-highlighter-pen-on-a-book-page-6958536/",
+    "license": "pexels-license",
+    "attribution": "kaboompics via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "reading",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set at the section's width on the reading column, cropped to a wide band with the hands and the marked paragraph in its centre; its ink tones are pushed toward",
+    "shape": "a wide band with square corners, no frame and no caption box",
+    "caption": "The reading is written beside the paragraph it judges, the way a marked-up essay comes back from a tutor."
+  },
+  {
+    "path": "/images/entities/free.svg",
+    "subject": "Free",
+    "purpose": "",
+    "alt": "Free",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "free",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/starter.svg",
+    "subject": "Deep Read",
+    "purpose": "",
+    "alt": "Deep Read",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "starter",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/starter-annual.svg",
+    "subject": "Deep Read (yearly)",
+    "purpose": "",
+    "alt": "Deep Read (yearly)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "starter-annual",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pro.svg",
+    "subject": "Deep Read Pro",
+    "purpose": "",
+    "alt": "Deep Read Pro",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pro",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pro-annual.svg",
+    "subject": "Deep Read Pro (yearly)",
+    "purpose": "",
+    "alt": "Deep Read Pro (yearly)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pro-annual",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pack-5.svg",
+    "subject": "5 Deep Reads",
+    "purpose": "",
+    "alt": "5 Deep Reads",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pack-5",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#0e2b28;--surface:#173f3a;--surface-alt:#1d4a43;--text:#f3f7f4;--text-muted:#b9cfc6;--line:#4a7a70;--hairline:#2f5f56;--accent:#f6c445;--on-accent:#12302c;--secondary:#8fd3bd;--radius:4px;--radius-card:8px;--font-heading:'Literata',Georgia,serif;--font-body:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif}\nhtml{background:var(--background);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.55}\nbody{background:var(--background);color:var(--text);font-family:var(--font-body)}\nh1,h2,h3{font-family:var(--font-heading);font-weight:600;line-height:1.22;letter-spacing:-0.01em;text-wrap:balance}\nh1{font-size:clamp(1.45rem,2.1vw,1.9rem)}\nh2{font-size:clamp(1.25rem,1.6vw,1.5rem)}\nh3{font-size:1.02rem;line-height:1.35}\np,li{text-wrap:pretty}\na{color:var(--secondary);text-underline-offset:.18em}\na:hover{color:var(--accent)}\n:focus-visible{outline:2px solid var(--accent);outline-offset:2px}\n.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius);font-weight:700;min-height:52px;padding:0 1.4rem}\n.ss-primary:hover{background:#ffd867}\n.ss-primary:active{background:#e2ae33}\n.ss-primary[aria-disabled='true'],.ss-primary:disabled{background:var(--surface-alt);color:var(--text-muted);cursor:not-allowed}\n.ss-secondary{background:transparent;color:var(--text);border:2px solid var(--accent);border-radius:var(--radius);min-height:48px;padding:0 1.1rem}\n.ss-secondary:hover{background:var(--surface-alt);color:var(--accent)}\n.ss-drop,.ss-field-control textarea,.ss-field-control input{background:#0b2624;color:var(--text);border:1px solid var(--line);border-radius:var(--radius)}\n.ss-field-control textarea{font-family:var(--font-heading);font-size:1.05rem;line-height:1.6}\n.ss-field-control textarea::placeholder{color:#8ea8a0}\n.ss-field-control input:focus,.ss-field-control textarea:focus,.ss-drop:focus-within{border-color:var(--accent)}\n.ss-drop.is-dragging{border-color:var(--accent);background:var(--surface-alt)}\n.ss-tool{background:var(--surface);border-radius:var(--radius-card)}\n.ss-footer{background:#0a2220;color:var(--text-muted)}\n.ss-mark{background:var(--accent);color:var(--on-accent);padding:0 .18em;border-radius:2px}\n.ss-margin{width:3px;background:var(--hairline)}\n@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "draft-reading"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Literata:wght@400;700&display=swap"],
+  "ogImage": "/images/reading-moment.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "The tool",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "AI Detector is an independent site run by its owner and is not affiliated with Turnitin or any school. Its reading estimates how a draft reads; it is not an official Turnitin result, not proof of authorship, and not advice on academic misconduct."
+}

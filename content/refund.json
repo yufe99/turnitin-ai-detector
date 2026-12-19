@@ -1,0 +1,138 @@
+{
+  "title": "AI Detector refunds and cancelling a plan",
+  "description": "How billing works at AI Detector: cancel any time, keep the deep reads you paid for to the end of the period, and what a refund does and does not cover.",
+  "h1": "Refunds and cancellation",
+  "heroText": "Cloud deep reads are sold as monthly plans, yearly plans and one-time packs. This page covers stopping a plan, what happens to reads you have already paid for, and when a refund applies.",
+  "ctas": [
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Cancel at any time by writing through the [contact page](/contact/) from the email you paid with. A plan runs to the end of the period already paid for, and the cloud deep reads in that period stay usable until it ends.",
+      "items": [
+        {
+          "title": "Monthly",
+          "body": "Cancel before the next charge and no further month is billed."
+        },
+        {
+          "title": "Yearly",
+          "body": "A yearly plan is cancelled the same way and runs to the end of the paid year."
+        }
+      ]
+    },
+    {
+      "id": "packs",
+      "title": "One-time packs",
+      "body": "A pack of five cloud deep reads is bought once. Its reads never expire, so they wait in the account until they are used, with or without a plan running."
+    },
+    {
+      "id": "failed-reads",
+      "title": "When a read fails",
+      "body": "A cloud deep read that fails before it returns a reading is not counted against your allowance. Write through the contact form with the time and the plan you were on, so the failed read can be traced and the allowance corrected."
+    },
+    {
+      "id": "not-refundable",
+      "title": "What a refund does not cover",
+      "body": "",
+      "items": [
+        {
+          "title": "A reading you disagree with",
+          "body": "A deep read that returns a reading is delivered, even when you think the score is wrong. The [terms of use](/terms/) explain what a reading can and cannot show."
+        },
+        {
+          "title": "Reads already spent",
+          "body": "Reads from a pack that have been used are not refunded."
+        },
+        {
+          "title": "A finished period",
+          "body": "A month or year that has already run is not refunded after it ends."
+        }
+      ]
+    },
+    {
+      "id": "moving-between-plans",
+      "title": "Moving between plans",
+      "body": "A plan is changed when its period ends: buy the plan you want next on the [pricing page](/pricing/) and let the current one finish. Reads you have already paid for stay usable either way."
+    },
+    {
+      "id": "how-a-refund-arrives",
+      "title": "How a refund arrives",
+      "body": "A refund goes back to the card or account you paid with, through the payment provider. How long it takes to appear is set by your bank rather than by the site."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What if I have been charged twice?",
+      "answer": "Write through the contact page with the date of both charges and the email you paid with. A duplicate is checked against the payment provider's record and returned once it is confirmed."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/refund/#webpage",
+        "url": "https://site.example/refund/",
+        "name": "AI Detector refunds and cancelling a plan",
+        "description": "How billing works at AI Detector: cancel any time, keep the deep reads you paid for to the end of the period, and what a refund does and does not cover.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "url": "https://site.example/",
+        "name": "AI Detector"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/refund/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Refunds and cancellation",
+            "item": "https://site.example/refund/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/refund/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What if I have been charged twice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write through the contact page with the date of both charges and the email you paid with. A duplicate is checked against the payment provider's record and returned once it is confirmed."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
