@@ -83,7 +83,10 @@ export function FaqList({ items }: { items: FaqLike[] }) {
   return (
     <div className="faq">
       {items.map((item) => (
-        <details className="faq-item" key={item.question} open>
+        // Answers stay folded: an open answer makes the FAQ the longest block
+        // on the page, and the answer is one click (and one screen) away while
+        // its text stays in the HTML.
+        <details className="faq-item" key={item.question}>
           <summary>
             <span>{item.question}</span>
             <span className="faq-toggle" aria-hidden="true" />
