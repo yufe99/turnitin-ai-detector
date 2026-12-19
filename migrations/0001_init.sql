@@ -39,13 +39,15 @@ CREATE TABLE IF NOT EXISTS shipsite_contact_messages (
 );
 
 CREATE TABLE IF NOT EXISTS shipsite_events (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  name TEXT NOT NULL,
+  id TEXT PRIMARY KEY,
+  name TEXT,
   path TEXT,
   props TEXT,
-  sid TEXT,
-  created_at TEXT NOT NULL
+  occurred_at TEXT,
+  sid TEXT
 );
+
+CREATE INDEX IF NOT EXISTS shipsite_events_occurred_at ON shipsite_events (occurred_at);
 
 CREATE TABLE IF NOT EXISTS deep_reads (
   id TEXT PRIMARY KEY,

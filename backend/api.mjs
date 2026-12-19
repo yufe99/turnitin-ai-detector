@@ -260,6 +260,149 @@ async function deepReadOne(env, request, id) {
   }
 }
 
+/* The plan's Events section: page_view, tool_run and the funnel tags are stored in the D1 database
+ * bound as DB, table shipsite_events, by the one helper the pages call as each event happens. */
+
+const EVENTS_BATCH_MAX = 10;
+const EVENT_NAME_RE = /^[a-z][a-z0-9_]{1,39}$/;
+const EVENT_ID_RE = /^evt_[0-9a-f]{16}$/;
+const EVENT_PATH_MAX = 300;
+const EVENT_PROPS_MAX = 4000;
+const EVENT_SID_MAX = 64;
+const EVENT_WINDOW_MS = 60000;
+const EVENT_WINDOW_MAX = 120;
+/* These are written by the Worker itself, straight into shipsite_events with an "evs_" id:
+ * a payment a page reports is no payment. A browser posting one is refused, and nothing is stored. */
+const EVENT_SERVER_ONLY = new Set([
+  "purchase",
+  "refund",
+  "paid_task",
+  "checkout_started",
+  "checkout_completed",
+  "checkout_expired",
+  "payment_failed",
+]);
+/* Aggregate measurement keeps no visit, attempt or checkout reference in the row. */
+const EVENT_PROPS_SKIP = new Set(["attempt_id", "sid", "order_id", "checkout_id", "ref", "sfr"]);
+const eventRate = new Map();
+
+function eventProbe(request) {
+  const flag = request.headers.get("x-shipsite-probe") ?? "";
+  if (flag && flag !== "0") return true;
+  return Boolean(request.headers.get("x-shipsite-qa-visit"));
+}
+
+function eventRateKey(request) {
+  const qa = request.headers.get("x-shipsite-qa-visit");
+  if (qa) return "qa:" + String(qa).slice(0, 40);
+  const ip = request.headers.get("CF-Connecting-IP") ?? request.headers.get("X-Forwarded-For") ?? "";
+  let hash = 0;
+  for (let i = 0; i < ip.length; i += 1) hash = (hash * 31 + ip.charCodeAt(i)) | 0;
+  return "v" + hash;
+}
+
+function evtId() {
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  let hex = "";
+  for (const byte of bytes) hex += byte.toString(16).padStart(2, "0");
+  return "evt_" + hex;
+}
+
+function eventRateAllows(key) {
+  const now = Date.now();
+  if (eventRate.size > 5000) eventRate.clear();
+  const entry = eventRate.get(key);
+  if (!entry || now - entry.start >= EVENT_WINDOW_MS) {
+    eventRate.set(key, { start: now, count: 1 });
+    return true;
+  }
+  if (entry.count >= EVENT_WINDOW_MAX) return false;
+  entry.count += 1;
+  return true;
+}
+
+/* props: a few short scalars of the site's own. Never what the visitor typed, never a file name,
+ * never an order or checkout reference. The kit's probe flag is kept, so QA's own visits stay
+ * visible as probes in the owner's funnel. */
+function eventProps(raw, probe, sessionMode) {
+  const out = {};
+  if (!raw || typeof raw !== "object") return out;
+  let count = 0;
+  for (const [key, value] of Object.entries(raw)) {
+    if (count >= 12) break;
+    if (!/^[a-z][a-z0-9_]{0,39}$/.test(key)) continue;
+    if (!sessionMode && EVENT_PROPS_SKIP.has(key)) continue;
+    if (typeof value === "number" && Number.isFinite(value)) out[key] = value;
+    else if (typeof value === "boolean") out[key] = value;
+    else if (typeof value === "string" && value.length <= 80) out[key] = value;
+    else continue;
+    count += 1;
+  }
+  if (probe) out.probe = 1;
+  return JSON.stringify(out).length > EVENT_PROPS_MAX ? {} : out;
+}
+
+function eventRow(raw, probe, sessionMode) {
+  if (!raw || typeof raw !== "object") return null;
+  const name = String(raw.name ?? "").trim();
+  if (!EVENT_NAME_RE.test(name)) return null;
+  if (EVENT_SERVER_ONLY.has(name)) return null;
+  let path = String(raw.path ?? "").split(/[?#]/)[0].slice(0, EVENT_PATH_MAX);
+  if (path && !path.startsWith("/")) path = "/" + path;
+  const givenId = String(raw.event_id ?? raw.id ?? "");
+  return {
+    id: EVENT_ID_RE.test(givenId) ? givenId : evtId(),
+    name,
+    path,
+    props: JSON.stringify(eventProps(raw.props, probe, sessionMode)),
+    occurred_at: new Date().toISOString(),
+    sid: sessionMode ? String(raw.sid ?? "").slice(0, EVENT_SID_MAX) : "",
+  };
+}
+
+async function recordEvents(env, request) {
+  const probe = eventProbe(request);
+  if (!eventRateAllows(eventRateKey(request))) {
+    return new Response(null, { status: 204, headers: { "X-Shipsite-Events": "rate-limited" } });
+  }
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return fail("invalid_body", "The event could not be read.", 400);
+  }
+  const list = Array.isArray(body?.events) ? body.events : Array.isArray(body) ? body : [body];
+  const sessionMode = String(env.SHIPSITE_MEASUREMENT_MODE ?? "aggregate") === "session";
+  const rows = [];
+  for (const raw of list.slice(0, EVENTS_BATCH_MAX)) {
+    const name = String(raw?.name ?? "").trim();
+    if (EVENT_SERVER_ONLY.has(name)) {
+      return fail("server_event", "That event is written by the Worker when a payment settles, never by a page.", 400);
+    }
+    const row = eventRow(raw, probe, sessionMode);
+    if (row) rows.push(row);
+  }
+  if (!rows.length) return fail("invalid_event", "That event has no name the site reports.", 400);
+  if (!env.DB) {
+    /* The event database binding is what this route is waiting on: without it the event is
+     * accepted by the page and stored nowhere, so say so rather than answer as if it was stored. */
+    return new Response(null, { status: 204, headers: { "X-Shipsite-Events": "unbound" } });
+  }
+  try {
+    await env.DB.batch(
+      rows.map((row) =>
+        env.DB.prepare(
+          "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(id) DO NOTHING",
+        ).bind(row.id, row.name, row.path, row.props, row.occurred_at, row.sid),
+      ),
+    );
+  } catch {
+    return new Response(null, { status: 204, headers: { "X-Shipsite-Events": "unavailable" } });
+  }
+  return new Response(null, { status: 204, headers: { "X-Shipsite-Events": "stored" } });
+}
+
 export async function handleApi(request, env) {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "") || "/api";
@@ -321,7 +464,7 @@ export async function handleApi(request, env) {
 
   if (path === "/api/_site/events") {
     if (method !== "POST") return fail("method_not_allowed", "Events arrive as POST.", 405);
-    return new Response(null, { status: 204 });
+    return recordEvents(env, request);
   }
 
   if (path === "/api/deep-read") {

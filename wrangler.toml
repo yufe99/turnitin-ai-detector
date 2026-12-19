@@ -43,6 +43,7 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-5e6c8d5c-846-turnitin-ai-det.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 SHIPSITE_PROJECT_ID = "prj_5e6c8d5c-846"
+SHIPSITE_MEASUREMENT_MODE = "aggregate"
 
 [[env.preview.r2_buckets]]
 binding = "CONTACT_BUCKET"
@@ -68,6 +69,7 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://turnitin-ai-detector.yufe99.workers.dev"
 SHIPSITE_ENVIRONMENT = "production"
 SHIPSITE_PROJECT_ID = "prj_5e6c8d5c-846"
+SHIPSITE_MEASUREMENT_MODE = "aggregate"
 
 [[env.production.r2_buckets]]
 binding = "CONTACT_BUCKET"
