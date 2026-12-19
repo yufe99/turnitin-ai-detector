@@ -2,6 +2,7 @@ import type { NativeRouteProps } from "./registry";
 import { PageBody, type FaqLike, type SectionLike } from "./PageBody";
 import { DraftReadingTool } from "./DraftReadingTool";
 import { Prose } from "./Prose";
+import { RelatedPages } from "./page-parts";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import { uiStringsFor } from "../../lib/ui-strings";
 
@@ -30,7 +31,20 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
         </section>
         <div className="ss-container page-flow">
           {content.heroText ? <Prose className="lede" text={content.heroText} /> : null}
-          <PageBody sections={sections} faq={faq} closing={{ href: "#draft-checker", label: t.toolStart }} />
+          <PageBody
+            sections={sections}
+            faq={faq}
+            closing={{ href: "#draft-checker", label: t.toolStart }}
+            after={
+              <RelatedPages
+                title="When Turnitin flags writing you wrote"
+                links={[
+                  { href: "/when-turnitin-flags-your-writing/", label: "Flagged as AI? How to check a false positive" },
+                  { href: "/pricing/", label: "Free and paid readings" },
+                ]}
+              />
+            }
+          />
         </div>
       </main>
       <SiteFooter route={route} config={config} />

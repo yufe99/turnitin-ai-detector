@@ -1,0 +1,101 @@
+{
+  "title": "Turnitin AI Detector False Positive: Check and Fix It",
+  "description": "Turnitin flagged your own writing as AI? See what a false positive looks like, re-check the flagged paragraphs here, and keep evidence for your teacher.",
+  "h1": "Turnitin flagged your writing as AI: how to check a false positive and what to fix",
+  "heroText": "If Turnitin marked paragraphs you typed yourself, start with the paragraph, not the percentage. Read the report paragraph by paragraph, then check the exact flagged paragraph here to see its reading and the reasons behind it, and keep a record of what you changed for your teacher.",
+  "ctas": [
+    {
+      "label": "Check the flagged paragraph",
+      "href": "#draft-checker",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-looks-like",
+      "title": "What a false positive looks like",
+      "body": "A false positive is a high AI score on paragraphs you typed yourself. Read the report paragraph by paragraph: one paragraph can be marked while the ones around it are clear. This site's reading is not Turnitin's number and cannot predict it."
+    },
+    {
+      "id": "why-plain-writing-flags",
+      "title": "Why plain writing gets flagged",
+      "body": "Greetings, transitions, lists and fixed phrases such as 'In conclusion' repeat across thousands of essays. Detectors see that repetition as low-variation text, not as your own thinking, so an ordinary opening or a tidy conclusion can read high even when every word is yours."
+    },
+    {
+      "id": "check-the-paragraph",
+      "title": "Check the paragraph yourself before you argue",
+      "body": "Paste the exact flagged paragraph into the [checker on the homepage](/) and read that paragraph's reading and its reasons. Look at the paragraph, not just the overall number. The reasons are what you can point to when you talk to your teacher."
+    },
+    {
+      "id": "compare-before-after",
+      "title": "Compare before and after",
+      "body": "Re-run the same paragraph after you edit it. Keeping the paragraph the same is what shows which change actually moved the reading, instead of leaving you to guess."
+    },
+    {
+      "id": "edits-that-move-a-reading",
+      "title": "The edits that tend to move a reading",
+      "body": "These are revision moves, not a recipe for making text undetectable or getting past Turnitin.",
+      "items": [
+        {
+          "title": "Swap template phrases for your own specifics",
+          "body": "Replace fixed openings, transitions and closings with the detail only you would add."
+        },
+        {
+          "title": "Cut filler sentences",
+          "body": "Remove sentences that only announce what you are about to say."
+        },
+        {
+          "title": "Vary sentence length",
+          "body": "Mix short sentences with longer ones so the rhythm is not one repeated pattern."
+        },
+        {
+          "title": "Remove filler openers",
+          "body": "Start with the point instead of a warm-up phrase."
+        }
+      ]
+    },
+    {
+      "id": "evidence-to-keep",
+      "title": "Evidence to keep for a teacher or reviewer",
+      "body": "Keep three things so the case is easy to follow.",
+      "items": [
+        {
+          "title": "Your earlier draft",
+          "body": "The version before the edits."
+        },
+        {
+          "title": "What you changed and when",
+          "body": "A short dated note is enough."
+        },
+        {
+          "title": "The written report a deep read produces",
+          "body": "The [pricing page](/pricing/) explains what that report carries."
+        }
+      ]
+    },
+    {
+      "id": "when-not-to-fight",
+      "title": "When not to fight it",
+      "body": "If a passage really was AI-assisted, fix the source material and say so. Arguing about the number does not change what the passage is."
+    },
+    {
+      "id": "next-step",
+      "title": "Next step: check the whole piece",
+      "body": "Run the whole piece through the [AI detector on the homepage](/), then re-check the paragraphs you changed. Use the same reading on this page for each paragraph you edited."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does this checker match Turnitin?",
+      "answer": "No. This site's reading is not Turnitin's number and cannot predict it. Use it to see which paragraphs carry the signals and why, not as a forecast of the score your teacher will see."
+    },
+    {
+      "question": "Why can human writing read high?",
+      "answer": "Because the phrases detectors look for, such as greetings, transitions, lists and fixed phrases, are common in ordinary essays. A high reading means the paragraph looks like that kind of text, not that a person did not write it."
+    },
+    {
+      "question": "What should I say to a teacher?",
+      "answer": "Show your earlier draft, the dated note of what you changed, and the written report if you have one. Say what you changed and why, and keep the conversation about your process rather than about the percentage."
+    }
+  ]
+}

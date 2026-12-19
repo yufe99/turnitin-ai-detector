@@ -207,6 +207,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/when-turnitin-flags-your-writing/",
+      "contentKey": "when-turnitin-flags-your-writing",
+      "role": "tool_adjacent",
+      "title": "Turnitin AI Detector False Positive: Check and Fix It",
+      "description": "Turnitin flagged your own writing as AI? See what a false positive looks like, re-check the flagged paragraphs here, and keep evidence for your teacher.",
+      "index": true,
+      "navLabel": "Flagged as AI?",
+      "lastModified": "2026-12-19",
+      "canonical": "/when-turnitin-flags-your-writing/"
     }
   ],
   "nav": [
@@ -217,6 +228,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Flagged as AI?",
+      "href": "/when-turnitin-flags-your-writing/"
     }
   ],
   "navGroups": [],
@@ -975,6 +990,10 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
+        },
+        {
+          "label": "Flagged as AI?",
+          "href": "/when-turnitin-flags-your-writing/"
         },
         {
           "label": "Contact",

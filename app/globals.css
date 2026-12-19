@@ -130,6 +130,26 @@ a.ss-primary:hover {
 .doc-flow-single > .doc-read {
   max-width: 68ch;
 }
+/* the pages beside this one, at the foot of a page */
+.doc-related {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0 0 56px;
+}
+.doc-related h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+.doc-related ul {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.doc-related a {
+  color: var(--text);
+}
 .doc-split {
   display: grid;
   grid-template-columns: 230px minmax(0, 1fr);

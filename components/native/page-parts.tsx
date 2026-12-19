@@ -136,3 +136,21 @@ export function SectionContent({ section }: { section: SectionLike }) {
     </>
   );
 }
+
+/** The pages beside this one, at the foot of a page: the neighbours a reader
+ * wants next, labelled with the site's own route name. */
+export function RelatedPages({ title, links }: { title: string; links: { href: string; label: string }[] }) {
+  if (!links.length) return null;
+  return (
+    <nav className="doc-related" aria-labelledby="related-h">
+      <h2 id="related-h">{title}</h2>
+      <ul>
+        {links.map((link) => (
+          <li key={link.href}>
+            <a href={link.href}>{link.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
