@@ -35,7 +35,7 @@ const primary = {
   toolWorking: "Reading your draft",
   toolWorkingNote: "Scoring each paragraph for sentence rhythm, word choice and shape.",
   toolRunNote: "See which paragraphs look most like AI, and why.",
-  toolPrivacy: "Signals are computed on this device. Nothing is uploaded for the free reading.",
+  toolPrivacy: "Free: on-device reading, nothing uploaded. Paid Deep Reads (coming soon) run on our server.",
   toolAriaDraft: "Your draft, at least 25 words",
   toolAriaFile: "Choose a .txt or .md file to read",
 

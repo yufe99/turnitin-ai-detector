@@ -23,34 +23,30 @@
       "steps": [
         {
           "title": "Paste the text or drop a file",
-          "body": "Paste the text or drop a .txt or .md file. A Word document or PDF has to be saved as plain text first, because the reading works on wording."
+          "body": "Paste the text or drop a .txt or .md file."
         },
         {
           "title": "Open the paragraphs that scored high",
-          "body": "The whole-file figure is a summary; the paragraph readings tell you what to edit. Work down from the highest one."
+          "body": "The whole-file figure is a summary; the paragraph readings tell you what to edit."
         },
         {
           "title": "Try the suggested revision",
-          "body": "Each paragraph comes with one rewrite. Put your own version or the suggestion back in and run the check again on the same draft."
+          "body": "Each paragraph comes with one rewrite."
         },
         {
           "title": "Compare the two runs",
-          "body": "Keep the earlier numbers where you can see them. The change between two runs says more than either number on its own."
+          "body": "Keep the earlier numbers where you can see them."
         }
       ]
     },
     {
       "id": "reading",
       "title": "Reading the paragraphs",
-      "body": "Each paragraph gets its own number, because a paragraph is what a reader judges: one idea, its evidence and its shape. Here is what the numbers mean.",
+      "body": "Each paragraph gets its own number, because a paragraph is what a reader judges: one idea, its evidence and its shape.",
       "items": [
         {
           "title": "The 0–100 scale",
-          "body": "Zero means plain, specific, uneven prose; one hundred means the paragraph reads like generated text from start to finish. Most human essays land somewhere in the middle."
-        },
-        {
-          "title": "Paragraph first, file second",
-          "body": "The paragraph readings are what you act on. The whole-file figure is there so two versions of the same essay can be compared at a glance."
+          "body": "Zero means plain, specific, uneven prose; one hundred means the paragraph reads like generated text from start to finish."
         },
         {
           "title": "The signals behind a score",
@@ -61,31 +57,15 @@
           "body": "A date, a name, a source or a sentence that could be wrong changes a reading more than swapping synonyms does."
         },
         {
-          "title": "Detector output is a snapshot",
-          "body": "Detector output depends on the exact words in front of it. Cut one paragraph and the others can shift, which is why you compare runs rather than trust one."
-        },
-        {
           "title": "Human writing can score high",
           "body": "Human writing scores high when it is even and general: a template opening, a summary paragraph, a definition copied from a handbook."
-        },
-        {
-          "title": "Nothing is stored",
-          "body": "The reading lives in this tab. Close it and it is gone; the [privacy page](/privacy/) sets out what the site keeps and what it does not."
-        },
-        {
-          "title": "Formatting does not matter",
-          "body": "Copy the text back into your word processor to keep your layout. Bold, fonts and line spacing change nothing in the reading."
-        },
-        {
-          "title": "Long paragraphs read differently",
-          "body": "A single 300-word paragraph gives the model more to judge than three short ones. Split a long paragraph and its readings may change with the split."
         }
       ]
     },
     {
       "id": "difference",
       "title": "Why the numbers differ",
-      "body": "The percentage on a Turnitin report and the number on this page come from different models reading for different purposes. Here is what actually separates them.",
+      "body": "The percentage on a Turnitin report and the number on this page come from different models reading for different purposes.",
       "items": [
         {
           "title": "Different models, different training",
@@ -97,35 +77,11 @@
         },
         {
           "title": "A similarity score is a different measure",
-          "body": "The similarity score on the same report counts how much text matches other sources. The AI-writing figure answers a different question, and neither one is a verdict on who wrote the essay."
-        },
-        {
-          "title": "Whole document versus paragraph",
-          "body": "A single percentage can hide the four lines that caused it, or spread one weak paragraph across 1,200 strong words. Paragraph readings show where a number came from."
+          "body": "The similarity score on the same report counts how much text matches other sources."
         },
         {
           "title": "No prediction of your Turnitin figure",
           "body": "This site does not predict your Turnitin percentage and does not score the same way. A match between the two numbers would be a coincidence, not a check."
-        },
-        {
-          "title": "Paid detectors disagree too",
-          "body": "Detectors that sell monthly plans to students include Copyleaks Personal from $13.99 a month and Originality.ai Pro from $12.95 a month, both on yearly billing (read 12 Dec 2026: [Copyleaks](https://copyleaks.com/pricing), [Originality.ai](https://originality.ai/pricing))."
-        },
-        {
-          "title": "Updates move the output",
-          "body": "Detector output changes when the model behind it is updated. Read any comparison, this one included, against the date it was last checked."
-        },
-        {
-          "title": "Two runs on identical text",
-          "body": "Run the same unchanged paragraph twice and the reading should hold still. A detector that swings on identical words is telling you its number is noisy."
-        },
-        {
-          "title": "Percentages are not comparable across tools",
-          "body": "A 40% from one detector means nothing on another tool's scale. The scales are built differently, so compare a draft against itself, not one tool's number against another's."
-        },
-        {
-          "title": "What to do with a mismatch",
-          "body": "If your report says 60% and this reading says 20%, the paragraph readings are the useful part: they name the lines a reader might question, whatever either number says."
         }
       ]
     },
@@ -151,22 +107,6 @@
           "body": "There is no humanizer, no make-it-undetectable mode and no advice on getting past a detector. The reading is for finding weak wording, not hiding it."
         },
         {
-          "title": "The cloud read is paid",
-          "body": "The stronger reading on our server is what the paid plan sells, and nothing on that side is free; prices are on the [pricing page](/pricing/) and refunds on the [refund page](/refund/)."
-        },
-        {
-          "title": "Wording, not process",
-          "body": "An essay built from your own notes can still read high, because the reading judges how the sentences are put together, not how you wrote them."
-        },
-        {
-          "title": "Detection accuracy has a ceiling",
-          "body": "Detection accuracy is a research problem, not a solved one. Any tool that hands you one number and no reasoning is asking for blind trust."
-        },
-        {
-          "title": "Send a result that looks wrong",
-          "body": "If a reading looks wrong, send the paragraph you checked and the number you expected through the [contact page](/contact/)."
-        },
-        {
           "title": "Terms of use",
           "body": "Using the site means accepting the [terms](/terms/), which set out what the reading is for."
         }
@@ -175,29 +115,21 @@
     {
       "id": "faq",
       "title": "Questions before you submit",
-      "body": "Six things students ask before they send a draft."
+      "body": "Four things students ask before they send a draft."
     }
   ],
   "faq": [
-    {
-      "question": "Does AI Detector give me my Turnitin score?",
-      "answer": "No. The site has no access to Turnitin and cannot produce or predict a Turnitin percentage. It gives its own 0–100 reading for your draft and for each paragraph, so you can see which parts of your own wording a reader might question."
-    },
     {
       "question": "How accurate is an AI detector?",
       "answer": "Accuracy varies by draft, and no published figure holds for every essay. Treat any single percentage, this one included, as a signal to inspect the paragraph rather than a fact about who wrote it."
     },
     {
       "question": "My report flagged my draft. Where do I start?",
-      "answer": "Start with the flagged text: the paragraphs the report marked, highest first. Rewrite the wording you could not defend in a conversation with your teacher, and keep your notes and earlier drafts. This site shows which paragraphs read as AI writing and why, but your institution decides what happens next."
+      "answer": "Start with the flagged text: the paragraphs the report marked, highest first. Rewrite the wording you could not defend in a conversation with your teacher, and keep your notes and earlier drafts."
     },
     {
       "question": "Why did a paragraph score higher after I edited it?",
-      "answer": "Readings follow wording, not effort. Shorter, more even sentences and more general claims usually read higher, even when the edit makes the paragraph clearer to a person. Compare that paragraph's signals before and after, not just its number."
-    },
-    {
-      "question": "What does the paid deep read add?",
-      "answer": "A stronger model on the site's server reads the whole draft at once, weighing the paragraphs against each other instead of one at a time. It returns the same per-paragraph readings and signals, and keeps a copy so you can compare before and after a rewrite. The [pricing page](/pricing/) shows what each plan carries."
+      "answer": "Readings follow wording, not effort. Shorter, more even sentences and more general claims usually read higher, even when the edit makes the paragraph clearer to a person."
     },
     {
       "question": "Can I show this reading as proof that I wrote my essay?",
@@ -238,14 +170,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does AI Detector give me my Turnitin score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The site has no access to Turnitin and cannot produce or predict a Turnitin percentage. It gives its own 0–100 reading for your draft and for each paragraph."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "How accurate is an AI detector?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -262,10 +186,10 @@
           },
           {
             "@type": "Question",
-            "name": "What does the paid deep read add?",
+            "name": "Why did a paragraph score higher after I edited it?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A stronger model on the site's server reads the whole draft at once, weighing the paragraphs against each other instead of one at a time, and keeps a copy so you can compare before and after a rewrite."
+              "text": "Readings follow wording, not effort. Shorter, more even sentences and more general claims usually read higher, even when the edit makes the paragraph clearer to a person."
             }
           },
           {
@@ -273,7 +197,7 @@
             "name": "Can I show this reading as proof that I wrote my essay?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No, and it should not be presented as proof. It estimates how text reads, not how it was written."
+              "text": "No, and it should not be presented as proof. It estimates how text reads, not how it was written. If you need to show your work, keep your drafts, notes and sources with their dates."
             }
           }
         ]

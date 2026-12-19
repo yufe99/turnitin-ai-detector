@@ -182,7 +182,6 @@ export function DraftReadingTool({
       <div className="rt-head">
         <div className="rt-head-text">
           <h2 className="rt-title">{t.toolTitle}</h2>
-          <p className="rt-sub">{t.toolTitleNote}</p>
         </div>
         <button type="button" className="rt-clear" onClick={clear} data-tool-clear>
           {t.toolClear}
