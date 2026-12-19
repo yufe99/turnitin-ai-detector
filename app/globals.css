@@ -57,6 +57,24 @@ a.ss-primary:hover {
   color: var(--on-accent);
 }
 
+/* The tool's one primary action keeps its solid accent fill while it is not
+   ready: its own label and the note beside it say what to paste, and the kit's
+   dimmed disabled primary left that label at 1.45:1 on the surface. */
+.ss-primary.rt-go[aria-disabled="true"] {
+  opacity: 1;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* A table's own caption (the approved copy names the table) leads the table
+   it labels, at the site's small type, never centred over the columns. */
+.ss-scroll > table > caption {
+  text-align: start;
+  padding-block-end: 0.5rem;
+  color: var(--text-muted);
+  font-size: var(--step--1, 0.9rem);
+}
+
 /* ---- page documents (inner pages) --------------------------------------- */
 .doc-head {
   padding: 52px 0 30px;
@@ -372,6 +390,18 @@ a.ss-primary:hover {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   padding-bottom: 18px;
+}
+.ladder-intro {
+  grid-column: 1 / -1;
+  margin: 0 0 2px;
+}
+.ladder-intro h2 {
+  margin: 0;
+}
+.ladder-intro p {
+  margin: 0.45rem 0 0;
+  max-width: 72ch;
+  color: var(--text-muted);
 }
 .ladder-card {
   background: var(--surface);

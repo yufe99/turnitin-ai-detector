@@ -37,9 +37,10 @@ function readItem(item: unknown): ReadItem {
   return {};
 }
 
-export function readTable(table: unknown): { columns: string[]; rows: string[][] } | null {
+export function readTable(table: unknown): { caption?: string; columns: string[]; rows: string[][] } | null {
   if (!table || typeof table !== "object") return null;
   const record = table as Record<string, unknown>;
+  const caption = typeof record.caption === "string" && record.caption.trim() ? record.caption : undefined;
   const rawColumns = Array.isArray(record.columns) ? record.columns : [];
   const columns = rawColumns.map((column) => {
     if (typeof column === "string") return column;
@@ -50,13 +51,16 @@ export function readTable(table: unknown): { columns: string[]; rows: string[][]
     return "";
   });
   const rawRows = Array.isArray(record.rows) ? record.rows : [];
-  const rows = rawRows.map((row) =>
-    Array.isArray(row)
-      ? row.map((cell) => (typeof cell === "string" ? cell : cell == null ? "" : String(cell)))
-      : [],
-  );
+  const rows = rawRows.map((row) => {
+    const cells = Array.isArray(row)
+      ? row
+      : row && typeof row === "object" && Array.isArray((row as Record<string, unknown>).cells)
+        ? ((row as Record<string, unknown>).cells as unknown[])
+        : [];
+    return cells.map((cell) => (typeof cell === "string" ? cell : cell == null ? "" : String(cell)));
+  });
   if (!columns.length && !rows.length) return null;
-  return { columns, rows };
+  return { caption, columns, rows };
 }
 
 export function Blocks({ items }: { items: unknown[] }) {
@@ -79,7 +83,7 @@ export function FaqList({ items }: { items: FaqLike[] }) {
   return (
     <div className="faq">
       {items.map((item) => (
-        <details className="faq-item" key={item.question}>
+        <details className="faq-item" key={item.question} open>
           <summary>
             <span>{item.question}</span>
             <span className="faq-toggle" aria-hidden="true" />
@@ -152,6 +156,7 @@ export function PageBody({
             {table ? (
               <div className="ss-scroll">
                 <table>
+                  {table.caption ? <caption>{table.caption}</caption> : null}
                   {table.columns.length ? (
                     <thead>
                       <tr>

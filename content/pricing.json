@@ -63,8 +63,7 @@
               "Not needed"
             ],
             "status": "working",
-            "recordKey": "free",
-            "observedAt": "2026-12-19"
+            "recordKey": "free"
           },
           {
             "cells": [
@@ -74,8 +73,7 @@
               "Created with your purchase"
             ],
             "status": "working",
-            "recordKey": "starter",
-            "observedAt": "2026-12-19"
+            "recordKey": "starter"
           },
           {
             "cells": [
@@ -85,8 +83,7 @@
               "Created with your purchase"
             ],
             "status": "working",
-            "recordKey": "starter-annual",
-            "observedAt": "2026-12-19"
+            "recordKey": "starter-annual"
           },
           {
             "cells": [
@@ -96,8 +93,7 @@
               "Created with your purchase"
             ],
             "status": "working",
-            "recordKey": "pro",
-            "observedAt": "2026-12-19"
+            "recordKey": "pro"
           },
           {
             "cells": [
@@ -107,8 +103,7 @@
               "Created with your purchase"
             ],
             "status": "working",
-            "recordKey": "pro-annual",
-            "observedAt": "2026-12-19"
+            "recordKey": "pro-annual"
           },
           {
             "cells": [
@@ -118,11 +113,9 @@
               "Created with your purchase"
             ],
             "status": "working",
-            "recordKey": "pack-5",
-            "observedAt": "2026-12-19"
+            "recordKey": "pack-5"
           }
-        ],
-        "lastCheckedAt": "2026-12-19"
+        ]
       }
     },
     {

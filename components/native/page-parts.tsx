@@ -47,7 +47,7 @@ export function DocHead({
   return (
     <div className="ss-container doc-head">
       <h1>{h1}</h1>
-      {lede ? <p className="doc-lede">{lede}</p> : null}
+      {lede ? <Prose className="doc-lede" text={lede} /> : null}
       {ctas && ctas.length ? <CtaRow ctas={ctas} /> : null}
       {aside}
     </div>
@@ -68,11 +68,15 @@ function stepText(step: unknown): { title: string; body: string } {
   return { title: pick("title", "label", "step"), body: pick("body", "text", "description", "detail") };
 }
 
-/** The date a table's copy carries, stated once beside the table. */
+/** The date a table's copy carries, stated once beside the table — only for a
+ *  table of outside data that links where each row came from. The site's own
+ *  prices and examples carry no checked date. */
 export function tableCheckedAt(section: SectionLike): string | null {
   const table = section.table as Record<string, unknown> | undefined;
-  if (table && typeof table.lastCheckedAt === "string") return table.lastCheckedAt;
-  return null;
+  if (!table || typeof table.lastCheckedAt !== "string") return null;
+  const rows = Array.isArray(table.rows) ? (table.rows as Record<string, unknown>[]) : [];
+  const citesSource = rows.some((row) => row && typeof row.sourceUrl === "string" && row.sourceUrl.trim());
+  return citesSource ? table.lastCheckedAt : null;
 }
 
 export function SectionContent({ section }: { section: SectionLike }) {
@@ -100,6 +104,7 @@ export function SectionContent({ section }: { section: SectionLike }) {
       {table ? (
         <div className="ss-scroll">
           <table>
+            {table.caption ? <caption>{table.caption}</caption> : null}
             {table.columns.length ? (
               <thead>
                 <tr>

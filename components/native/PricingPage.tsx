@@ -1,5 +1,6 @@
 import type { NativeRouteProps } from "./registry";
 import { FaqList, type FaqLike, type SectionLike } from "./PageBody";
+import { Prose } from "./Prose";
 import { DocHead, SectionContent, type CtaLike } from "./page-parts";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import { PLANS, readsLine, usd, type PlanRecord } from "../../lib/plans";
@@ -10,13 +11,30 @@ function yearOption(plan: PlanRecord): PlanRecord | undefined {
   return PLANS.find((candidate) => candidate.interval === "year" && candidate.name === `${plan.name} (yearly)`);
 }
 
-function LadderCard({ plan }: { plan: PlanRecord }) {
-  const yearly = plan.interval === "month" ? yearOption(plan) : undefined;
+type PlanCopy = { title?: string; body?: string };
+
+/** The approved card copy, matched to the plan by its name. */
+function copyFor(items: PlanCopy[], plan?: PlanRecord): PlanCopy | undefined {
+  if (!plan) return undefined;
+  return (
+    items.find((item) => item.title === plan.name) ??
+    items.find((item) => item.title === `${plan.name} (recommended)`)
+  );
+}
+
+function LadderCard({
+  plan,
+  copy,
+  yearlyCopy,
+  limitLine,
+}: {
+  plan: PlanRecord;
+  copy?: PlanCopy;
+  yearlyCopy?: PlanCopy;
+  limitLine: string;
+}) {
   const amount = plan.interval === "year" ? plan.amountUsd / 12 : plan.amountUsd;
   const unit = plan.interval === "once" ? " once" : plan.interval === "none" ? "" : "/month";
-  const yearlyLine = yearly
-    ? `Or ${usd(yearly.amountUsd)} a year, ${usd(yearly.amountUsd / 12)} a month, saving ${usd(plan.amountUsd * 12 - yearly.amountUsd)}.`
-    : "";
   return (
     <article className={`ladder-card${plan.id === "starter" ? " is-lead" : ""}`}>
       <h3 className="ladder-name">{plan.name.replace(" (yearly)", "")}</h3>
@@ -25,13 +43,11 @@ function LadderCard({ plan }: { plan: PlanRecord }) {
         {usd(amount)}
         {unit ? <span className="ladder-unit">{unit}</span> : null}
       </p>
-      <p className="ladder-gives">{readsLine(plan)}</p>
-      <p className="ladder-spec">
-        {plan.limits.charactersPerDeepRead
-          ? `Up to ${plan.limits.charactersPerDeepRead.toLocaleString("en-US")} characters a read.`
-          : "No upload, no account."}
-        {yearlyLine ? ` ${yearlyLine}` : ""}
-      </p>
+      {copy?.body ? <p className="ladder-gives">{copy.body}</p> : null}
+      {yearlyCopy?.body ? <p className="ladder-gives">{yearlyCopy.body}</p> : null}
+      {limitLine || readsLine(plan) ? (
+        <p className="ladder-spec">{[limitLine, readsLine(plan)].filter(Boolean).join(" ")}</p>
+      ) : null}
     </article>
   );
 }
@@ -39,9 +55,25 @@ function LadderCard({ plan }: { plan: PlanRecord }) {
 export function PricingPage({ route, content, config }: NativeRouteProps) {
   const sections = (content.sections ?? []) as unknown as SectionLike[];
   const faq = (content.faq ?? []) as unknown as FaqLike[];
+  const plansSection = sections.find((section) => section.id === "plans");
+  const planCopy = (Array.isArray(plansSection?.items) ? plansSection.items : []) as unknown as PlanCopy[];
   const ladder = PLANS.filter((plan) => plan.interval !== "year");
   const ctas = (content.ctas as unknown as CtaLike[]) ?? [];
   const freeCta = ctas.find((cta) => cta.href === "/");
+
+  // A character limit is stated on the first card that carries it, once.
+  const limitsStated = new Set<number>();
+  const cards = ladder.map((plan) => {
+    const limit = plan.limits.charactersPerDeepRead;
+    const fresh = limit > 0 && !limitsStated.has(limit);
+    if (fresh) limitsStated.add(limit);
+    return {
+      plan,
+      limitLine: fresh ? `Up to ${limit.toLocaleString("en-US")} characters a read.` : "",
+      copy: copyFor(planCopy, plan),
+      yearlyCopy: plan.interval === "month" ? copyFor(planCopy, yearOption(plan)) : undefined,
+    };
+  });
 
   return (
     <>
@@ -49,9 +81,26 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
       <main id="main">
         <DocHead h1={content.h1} lede={content.heroText} ctas={ctas} />
         <div className="ss-container doc-body">
-          <section className="ladder" id="plans" aria-label="The free and paid readings">
-            {ladder.map((plan) => (
-              <LadderCard key={plan.id} plan={plan} />
+          <section
+            className="ladder"
+            id="plans"
+            aria-labelledby={plansSection?.title ? "plans-h" : undefined}
+            aria-label={plansSection?.title ? undefined : "The free and paid readings"}
+          >
+            {plansSection?.title ? (
+              <div className="ladder-intro">
+                <h2 id="plans-h">{plansSection.title}</h2>
+                {plansSection.body ? <Prose className="ladder-lede" text={plansSection.body} /> : null}
+              </div>
+            ) : null}
+            {cards.map(({ plan, copy, yearlyCopy, limitLine }) => (
+              <LadderCard
+                key={plan.id}
+                plan={plan}
+                copy={copy}
+                yearlyCopy={yearlyCopy}
+                limitLine={limitLine}
+              />
             ))}
           </section>
           <p className="ladder-note">
