@@ -20,6 +20,7 @@ function LadderCard({ plan }: { plan: PlanRecord }) {
   return (
     <article className={`ladder-card${plan.id === "starter" ? " is-lead" : ""}`}>
       <h3 className="ladder-name">{plan.name.replace(" (yearly)", "")}</h3>
+      {plan.paid ? <p className="ladder-soon">Coming soon</p> : null}
       <p className="ladder-amount">
         {usd(amount)}
         {unit ? <span className="ladder-unit">{unit}</span> : null}

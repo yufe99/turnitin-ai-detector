@@ -7,47 +7,7 @@
     {
       "label": "Run the free reading",
       "href": "/",
-      "primary": false
-    },
-    {
-      "label": "Get Deep Read",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "starter",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Deep Read yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "starter-annual",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Deep Read Pro",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Deep Read Pro yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-annual",
-      "provider": "stripe"
-    },
-    {
-      "label": "Buy 5 deep reads",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pack-5",
-      "provider": "stripe"
+      "primary": true
     }
   ],
   "sections": [

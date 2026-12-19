@@ -391,6 +391,14 @@ a.ss-primary:hover {
   font-size: 1.06rem;
   font-weight: 600;
 }
+.ladder-soon {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
 .ladder-amount {
   margin: 0;
   font-family: var(--font-heading);
