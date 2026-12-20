@@ -86,6 +86,33 @@
       ]
     },
     {
+      "id": "trust",
+      "title": "Can you trust the reading?",
+      "body": "A single percentage is a signal to inspect, not a verdict about who wrote the text. Here is where the reading is reliable and where it drifts.",
+      "items": [
+        {
+          "title": "How the reading is produced",
+          "body": "The reading weighs the same features a careful reader would: how even the rhythm is, how specific the evidence is, how often the claims are hedged. It compares your paragraph against how generated text tends to read, and reports where your draft sits on that line."
+        },
+        {
+          "title": "What it is accurate at",
+          "body": "It reliably catches the shape of generated prose: long even sentences, general claims, little concrete detail. When a paragraph reads like a template, the number will say so — that is the useful direction."
+        },
+        {
+          "title": "Where it goes wrong",
+          "body": "Its misses sit at the edges. A very short paragraph, heavily edited text, translated prose, and writing built from an outline can all read as generated when they are not. A high number here is a reason to inspect the paragraph, not to accuse anyone."
+        },
+        {
+          "title": "Which writing shapes move a reading up or down",
+          "body": "Concrete detail pulls it down — a date, a name, a source, a figure, an example you can check. Even rhythm and general claims pull it up — a template opening, a summary paragraph, a definition copied from a handbook. The same edit can move two paragraphs in opposite directions."
+        },
+        {
+          "title": "Reading a result you disagree with",
+          "body": "Check the signals the reading names against the paragraph yourself. If you can defend every sentence in a conversation with your teacher, keep your notes and earlier drafts. If you cannot, rewrite the wording rather than the number."
+        }
+      ]
+    },
+    {
       "id": "limits",
       "title": "What it cannot do",
       "body": "This is a second opinion before you submit, and it is clear about its edges.",
