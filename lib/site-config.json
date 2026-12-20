@@ -229,6 +229,17 @@
       "navLabel": "Turnitin alternative",
       "lastModified": "2026-12-20",
       "canonical": "/closest-free-ai-detector-to-turnitin/"
+    },
+    {
+      "path": "/what-does-turnitin-ai-percentage-mean/",
+      "contentKey": "what-does-turnitin-ai-percentage-mean",
+      "role": "guide",
+      "title": "Turnitin AI Percentage Explained: What the Number Means",
+      "description": "A Turnitin AI percentage is not a similarity score. Learn what the number covers, how to read it paragraph by paragraph, and what it cannot tell you.",
+      "index": true,
+      "navLabel": "AI percentage meaning",
+      "lastModified": "2026-12-20",
+      "canonical": "/what-does-turnitin-ai-percentage-mean/"
     }
   ],
   "nav": [
@@ -247,6 +258,10 @@
     {
       "label": "Turnitin alternative",
       "href": "/closest-free-ai-detector-to-turnitin/"
+    },
+    {
+      "label": "AI percentage meaning",
+      "href": "/what-does-turnitin-ai-percentage-mean/"
     }
   ],
   "navGroups": [],
@@ -1013,6 +1028,10 @@
         {
           "label": "Turnitin alternative",
           "href": "/closest-free-ai-detector-to-turnitin/"
+        },
+        {
+          "label": "AI percentage meaning",
+          "href": "/what-does-turnitin-ai-percentage-mean/"
         },
         {
           "label": "Contact",

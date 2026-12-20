@@ -1,0 +1,190 @@
+{
+  "title": "Turnitin AI Percentage Explained: What the Number Means",
+  "description": "A Turnitin AI percentage is not a similarity score. Learn what the number covers, how to read it paragraph by paragraph, and what it cannot tell you.",
+  "h1": "What does a Turnitin AI percentage actually mean?",
+  "heroText": "On a Turnitin report, that figure is a model's estimate of how much of the submitted text reads as AI-generated. It is not a measurement, not a grade, and not a verdict on who wrote the essay. It describes how the writing sounds to one model on one run, and it is meant to start a conversation about the text rather than to settle one.",
+  "ctas": [
+    {
+      "label": "Check my draft paragraph by paragraph",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "My report already flags me",
+      "href": "/when-turnitin-flags-your-writing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-figure-is",
+      "title": "Whose definition this is",
+      "body": "The definition above is Turnitin's own, from the description it publishes of its AI writing indicator at [Turnitin's own site](https://www.turnitin.com/), read on 20 December 2026. Nothing on this page measures Turnitin's product or adds an estimate of its figure; every statement about it describes what Turnitin publishes about itself.",
+      "items": [
+        {
+          "title": "An estimate, not a measurement",
+          "body": "There is no instrument that measures authorship. The figure is what a model reads out of the text."
+        },
+        {
+          "title": "Independent of Turnitin",
+          "body": "This site has no affiliation with Turnitin, no partnership and no endorsement, and it does not use their mark."
+        }
+      ]
+    },
+    {
+      "id": "where-the-whole-document-figure-comes-from",
+      "title": "Where the whole-document figure comes from",
+      "body": "The single number on the report is built from segment-level readings. The model reads the submission in pieces, scores each piece, and the report rolls those scores into one figure for the whole document.",
+      "items": [
+        {
+          "title": "One heavily flagged section",
+          "body": "A draft with a single strongly flagged section can land on the same document figure as a draft flagged lightly almost everywhere."
+        },
+        {
+          "title": "Many light flags",
+          "body": "The reverse is just as possible. The figure looks identical either way, and it does not tell you which shape your draft has."
+        },
+        {
+          "title": "What that means for you",
+          "body": "The document figure tells you something was read as generated. It does not tell you where, and it is the segments that answer where."
+        }
+      ]
+    },
+    {
+      "id": "reading-the-scale-band-by-band",
+      "title": "Reading the scale, band by band",
+      "body": "Read the scale as a description of how a passage sounds to the model, not as a mark out of a hundred. Three bands, in plain words:",
+      "items": [
+        {
+          "title": "Low",
+          "body": "A paragraph that reads like ordinary student prose, with the model finding little of the rhythm it associates with generated text."
+        },
+        {
+          "title": "Middle",
+          "body": "The ambiguous band: some signals present, some absent. This is where the reasons matter far more than the number."
+        },
+        {
+          "title": "High",
+          "body": "A paragraph whose style closely matches the model's picture of generated text. It is still a statement about style, not about authorship."
+        },
+        {
+          "title": "Short and heavily quoted passages",
+          "body": "A paragraph of a few lines, or one that leans on quoted material, gives the model less of its own text to read, and the reading is correspondingly shakier."
+        },
+        {
+          "title": "The bands are not thresholds",
+          "body": "Nothing here is a pass or a fail line, and Turnitin's own band guidance is not cited on this page because it could not be confirmed from a source with a read date. Treat every band as a description, not a cut-off."
+        }
+      ]
+    },
+    {
+      "id": "not-the-similarity-score",
+      "title": "Not the similarity score",
+      "body": "Two figures appear on a Turnitin report and they answer different questions. Similarity compares the submission against a database of sources. The AI figure describes how the text reads. Neither is an originality mark.",
+      "items": [
+        {
+          "title": "Similarity",
+          "body": "It reports what share of the text matched something in the source database. A match is a match, not a finding of plagiarism; the report is where the matched sources are listed."
+        },
+        {
+          "title": "The AI figure",
+          "body": "It looks nothing up. A passage can match no source at all and still read high, and a heavily sourced passage can read low."
+        },
+        {
+          "title": "They move independently",
+          "body": "A draft can be highly similar and read low, or original and read high. Neither number corrects the other, and a gap between them is not an error to be fixed."
+        },
+        {
+          "title": "The phrases people search",
+          "body": "Queries like 'turnitin ai percentage explained' and 'turnitin ai score' both point at the AI figure, not at the similarity percentage printed beside it."
+        }
+      ]
+    },
+    {
+      "id": "one-document-figure-versus-paragraph-readings",
+      "title": "One document figure is not a paragraph-by-paragraph picture",
+      "body": "A document figure of 20% — the turnitin 20 percent ai case that brings most students to this question — is not the same as twenty paragraphs each reading 20. The document figure is a roll-up of segments, so it flattens the shape of the risk into a single average.",
+      "items": [
+        {
+          "title": "What 20% hides",
+          "body": "One section may be carrying almost all of it while nineteen paragraphs read near zero, or the risk may be spread thin across the whole draft."
+        },
+        {
+          "title": "What paragraph readings give",
+          "body": "A reading per paragraph tells you which sentences to open and edit, and which to leave alone."
+        },
+        {
+          "title": "Which one to work from",
+          "body": "Work from the paragraphs. A document figure can only tell you to look; a per-paragraph reading tells you where."
+        }
+      ]
+    },
+    {
+      "id": "checking-the-number-instead-of-trusting-it",
+      "title": "How to check the number instead of trusting it",
+      "body": "Five steps, in order. None of them is 'run it again until you like the answer'.",
+      "items": [
+        {
+          "title": "1. Open the flagged segments",
+          "body": "Start from the segments the report marks, not from the document figure. The segments are where the reading actually lives."
+        },
+        {
+          "title": "2. Read the text against the signals",
+          "body": "Where the report names what set it off, read that passage yourself and ask whether the description holds for what you wrote."
+        },
+        {
+          "title": "3. Confirm the version and the date",
+          "body": "Detectors change, and a reading belongs to the version and the date that produced it. A figure quoted without them is a figure you cannot compare with anything."
+        },
+        {
+          "title": "4. Keep the earlier reading beside the new one",
+          "body": "After a revision, put the two runs side by side. The difference between them is the result, not either number on its own."
+        },
+        {
+          "title": "5. Treat no detector output as proof",
+          "body": "Not Turnitin's, and not this site's included. A reading is a reason to look at a passage, never a finding about who wrote it."
+        }
+      ]
+    },
+    {
+      "id": "where-to-go-next",
+      "title": "Where to go next",
+      "body": "With a draft in front of you, work from the paragraphs rather than the total.",
+      "items": [
+        {
+          "title": "Check it paragraph by paragraph",
+          "body": "The [home page](/) takes the draft, returns a 0–100 reading per paragraph with the signals behind each one and one suggested revision, and lets you run it again after editing."
+        },
+        {
+          "title": "If the report has already flagged you",
+          "body": "[When Turnitin flags your writing](/when-turnitin-flags-your-writing/) covers what to do next: what to keep, what to say, and how to explain the draft you actually wrote."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does the percentage actually count?",
+      "answer": "It counts the share of the submitted text that the model reads as generated, judged segment by segment. It is not a count of words, sentences or sources, and it is not a count of anything a person decided."
+    },
+    {
+      "question": "Does 100% mean the essay is fully AI-written?",
+      "answer": "No. It means the model read the whole submission as generated in style. A draft written entirely by hand can reach the top of the scale, and the figure is an estimate rather than a finding about who wrote it."
+    },
+    {
+      "question": "Is a high percentage the same as plagiarism?",
+      "answer": "No. Plagiarism is about using someone else's work without credit, and the AI figure never looks at sources. The similarity score is the figure on the report that compares your text against a database."
+    },
+    {
+      "question": "Why do two runs give different numbers?",
+      "answer": "Because the reading depends on the model, its version and the day it ran, and on the text itself if you changed anything between runs. Two numbers from different versions or dates are two different readings, not a correction of one by the other."
+    },
+    {
+      "question": "Can a draft I wrote myself score high?",
+      "answer": "Yes. Formal, uniform prose — the kind long academic writing often rewards — can read as generated to a model that learned that style as a pattern. A high reading is a reason to open the paragraphs, not a conclusion about you."
+    },
+    {
+      "question": "Will revising lower the number?",
+      "answer": "Often, but not always, and a lower number is not the point by itself. Edit the paragraphs that carry the signals, then re-run and compare the two readings instead of chasing a target."
+    }
+  ]
+}
