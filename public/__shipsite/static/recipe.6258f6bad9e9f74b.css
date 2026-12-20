@@ -83,7 +83,7 @@ a{color:inherit}
 .ss-primary[aria-disabled='true']:hover{background:#4f533a}
 .ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:2px}
 .ss-primary[aria-busy='true']{cursor:progress}
-.rt-privacy{margin:10px 0 0;font-size:13px;color:var(--text-muted)}
+.rt-more{margin:12px 0 0}\n.rt-more>summary{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 0;cursor:pointer;font:inherit;font-size:13.5px;color:var(--text-muted);text-decoration:underline;text-underline-offset:3px}\n.rt-more>summary:hover{color:var(--text)}\n.rt-more>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}\n.rt-more-body{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:10px}\n.rt-more-body .rt-sample-credit{flex-basis:100%;margin:0}.rt-privacy{margin:10px 0 0;font-size:13px;color:var(--text-muted)}
 .rt-progress{display:flex;align-items:center;gap:10px;margin:14px 0 0;font-size:14.5px;color:var(--text)}
 .rt-progress-dot{width:10px;height:10px;border-radius:50%;background:var(--accent);animation:rtpulse 1s ease-in-out infinite}
 @keyframes rtpulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.55);opacity:.5}}

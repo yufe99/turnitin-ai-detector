@@ -30,6 +30,7 @@ const primary = {
   toolSampleCredit: "Sample written for this demo. No third-party text.",
   toolFileHint: "or drop one here",
   toolFileDrop: "Drop it to read it",
+  toolMore: "More options",
   toolStart: "Check my draft",
   toolStartEmpty: "Paste at least 25 words",
   toolWorking: "Reading your draft",
