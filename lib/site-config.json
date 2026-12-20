@@ -42,7 +42,7 @@
       "copyContractRef": "copy:2ab256b36dee5d54c4e5e8a73045587d90d0438c849b1577a96bea29f9e181ec",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-19"
+      "lastModified": "2026-12-20"
     },
     {
       "path": "/pricing/",
@@ -1024,6 +1024,7 @@
     }
   ],
   "footerNote": "AI Detector is an independent site run by its owner and is not affiliated with Turnitin or any school. Its reading estimates how a draft reads; it is not an official Turnitin result, not proof of authorship, and not advice on academic misconduct.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1031,5 +1032,6 @@
       "google_sign_in",
       "live_payment_keys"
     ]
-  }
+  },
+  "googleSiteVerification": "4JsCGb7S3UrfCzGKbaiRhJZ9qaXENsHa6VUXsr6Bta0"
 }
