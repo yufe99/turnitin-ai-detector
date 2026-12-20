@@ -1,7 +1,8 @@
 import type { NativeRouteProps } from "./registry";
 import { DraftReadingTool } from "./DraftReadingTool";
 import { FaqList, type FaqLike, type SectionLike } from "./PageBody";
-import { DocHead, RelatedPages, SectionContent, type CtaLike } from "./page-parts";
+import { CtaRow, DocHead, RelatedPages, SectionContent, type CtaLike } from "./page-parts";
+import { Prose } from "./Prose";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import { uiStringsFor } from "../../lib/ui-strings";
 
@@ -22,11 +23,13 @@ export function FlaggedPage({ route, content, config }: NativeRouteProps) {
     <>
       <SiteHeader route={route} config={config} />
       <main id="main">
-        <DocHead h1={content.h1} lede={content.heroText} ctas={ctas} />
+        <DocHead h1={content.h1} />
         <div className="ss-container doc-body">
           <section id="draft-checker" aria-label={t.toolTitle}>
             <DraftReadingTool t={t} language={config.language} sampleDraft={sampleDraft} />
           </section>
+          {content.heroText ? <Prose className="doc-lede" text={content.heroText} /> : null}
+          <CtaRow ctas={ctas} />
           <div className="doc-flow doc-flow-single">
             {sections.map((section) => (
               <section key={section.id} id={section.id} className="doc-read" aria-labelledby={`${section.id}-h`}>
