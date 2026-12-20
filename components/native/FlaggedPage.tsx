@@ -57,6 +57,10 @@ export function FlaggedPage({ route, content, config }: NativeRouteProps) {
                 href: "/closest-free-ai-detector-to-turnitin/",
                 label: "Turnitin alternative: what this check does, side by side",
               },
+              {
+                href: "/what-does-turnitin-ai-percentage-mean/",
+                label: "What does your Turnitin AI percentage mean?",
+              },
             ]}
           />
         </div>
