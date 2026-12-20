@@ -218,6 +218,17 @@
       "navLabel": "Flagged as AI?",
       "lastModified": "2026-12-19",
       "canonical": "/when-turnitin-flags-your-writing/"
+    },
+    {
+      "path": "/closest-free-ai-detector-to-turnitin/",
+      "contentKey": "closest-free-ai-detector-to-turnitin",
+      "role": "compare",
+      "title": "Turnitin AI Detector Alternative: A Side-by-Side Comparison",
+      "description": "Turnitin sells only to institutions and gives one overall figure. How this per-paragraph check compares, what it can and cannot do, and when it is not enough.",
+      "index": true,
+      "navLabel": "Turnitin alternative",
+      "lastModified": "2026-12-20",
+      "canonical": "/closest-free-ai-detector-to-turnitin/"
     }
   ],
   "nav": [
@@ -232,6 +243,10 @@
     {
       "label": "Flagged as AI?",
       "href": "/when-turnitin-flags-your-writing/"
+    },
+    {
+      "label": "Turnitin alternative",
+      "href": "/closest-free-ai-detector-to-turnitin/"
     }
   ],
   "navGroups": [],
@@ -994,6 +1009,10 @@
         {
           "label": "Flagged as AI?",
           "href": "/when-turnitin-flags-your-writing/"
+        },
+        {
+          "label": "Turnitin alternative",
+          "href": "/closest-free-ai-detector-to-turnitin/"
         },
         {
           "label": "Contact",

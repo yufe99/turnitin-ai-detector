@@ -50,6 +50,10 @@ export function FlaggedPage({ route, content, config }: NativeRouteProps) {
             links={[
               { href: "/", label: "The draft checker on the homepage" },
               { href: "/pricing/", label: "Free and paid readings" },
+              {
+                href: "/closest-free-ai-detector-to-turnitin/",
+                label: "Turnitin alternative: what this check does, side by side",
+              },
             ]}
           />
         </div>
