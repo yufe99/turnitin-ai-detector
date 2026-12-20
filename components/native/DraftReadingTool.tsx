@@ -183,9 +183,6 @@ export function DraftReadingTool({
         <div className="rt-head-text">
           <h2 className="rt-title">{t.toolTitle}</h2>
         </div>
-        <button type="button" className="rt-clear" onClick={clear} data-tool-clear>
-          {t.toolClear}
-        </button>
       </div>
 
       <div
@@ -227,6 +224,38 @@ export function DraftReadingTool({
             {formatMessage(t.toolWordCount, { count: formatNumber(words, language) })}
             {fileName ? <span className="rt-file-name"> · {fileName}</span> : null}
           </span>
+        </div>
+      </div>
+
+      {error ? (
+        <p className="rt-error" role="alert">
+          {error}
+        </p>
+      ) : null}
+
+      <div className="rt-run">
+        <p className="rt-run-note" id="rt-hint">
+          {t.toolRunNote}
+        </p>
+        <button
+          type="button"
+          className={`ss-primary rt-go${ready && state !== "working" ? "" : " is-not-ready"}`}
+          data-tool-run
+          data-jtbd-action
+          aria-disabled={words === 0 || state === "working" ? "true" : undefined}
+          aria-busy={state === "working" ? "true" : undefined}
+          onClick={run}
+        >
+          {primaryLabel}
+        </button>
+      </div>
+
+      {/* The demo draft, the file picker and Clear are the tool's secondary
+          controls: they wait behind one disclosure so the first screen asks
+          only for the draft and the start. */}
+      <details className="rt-more">
+        <summary>{t.toolMore}</summary>
+        <div className="rt-more-body">
           {sampleDraft ? (
             <button
               type="button"
@@ -256,37 +285,16 @@ export function DraftReadingTool({
             />
             {t.toolChooseFile}
           </label>
+          <button type="button" className="rt-clear" onClick={clear} data-tool-clear>
+            {t.toolClear}
+          </button>
+          {sampleDraft ? (
+            <p className="rt-sample-credit" data-shipsite-example-credit>
+              {t.toolSampleCredit}
+            </p>
+          ) : null}
         </div>
-      </div>
-
-      {sampleDraft ? (
-        <p className="rt-sample-credit" data-shipsite-example-credit>
-          {t.toolSampleCredit}
-        </p>
-      ) : null}
-
-      {error ? (
-        <p className="rt-error" role="alert">
-          {error}
-        </p>
-      ) : null}
-
-      <div className="rt-run">
-        <p className="rt-run-note" id="rt-hint">
-          {t.toolRunNote}
-        </p>
-        <button
-          type="button"
-          className={`ss-primary rt-go${ready && state !== "working" ? "" : " is-not-ready"}`}
-          data-tool-run
-          data-jtbd-action
-          aria-disabled={words === 0 || state === "working" ? "true" : undefined}
-          aria-busy={state === "working" ? "true" : undefined}
-          onClick={run}
-        >
-          {primaryLabel}
-        </button>
-      </div>
+      </details>
 
       {state === "working" ? (
         <p className="rt-progress" role="status">
