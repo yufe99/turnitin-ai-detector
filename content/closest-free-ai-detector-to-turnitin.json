@@ -16,145 +16,145 @@
   ],
   "sections": [
     {
-      "id": "why-students-look",
-      "title": "Why students look for a Turnitin alternative",
       "body": "The search usually starts with a deadline. Anyone looking for a Turnitin alternative free of an institutional account wants what an AI detector like Turnitin would tell them: which paragraphs are at risk, and why.",
+      "id": "why-students-look",
       "items": [
         {
-          "title": "Who Turnitin sells to",
-          "body": "Turnitin's AI detector is sold to institutions rather than to individual students, so the account, the run and the report all belong to the school. From [Turnitin's own site](https://www.turnitin.com/), read on 20 December 2026."
+          "body": "Turnitin's detector is sold to institutions rather than to individual students, so the account, the run and the report all belong to the school. A student who wants the reading has to ask for it. From [Turnitin's own site](https://www.turnitin.com/), read on 20 December 2026.",
+          "title": "Who holds the account — and who has to ask"
         },
         {
-          "title": "What its report gives",
-          "body": "One overall figure for the submission rather than a per-paragraph reason. It tells you that something was flagged, not which paragraphs carried it."
+          "body": "One overall figure for the submission rather than a per-paragraph reason. It tells you that something was flagged, not which paragraphs carried it.",
+          "title": "What its report gives"
         },
         {
-          "title": "Where these claims come from",
-          "body": "Every statement about Turnitin on this page describes what Turnitin publishes about its own product. This page measures nothing about Turnitin and adds no estimate of its figure."
+          "body": "Every statement about Turnitin on this page describes what Turnitin publishes about its own product. This page measures nothing about Turnitin and adds no estimate of its figure.",
+          "title": "Where these claims come from"
         }
-      ]
+      ],
+      "title": "Why students look for a Turnitin alternative"
     },
     {
-      "id": "two-numbers",
-      "title": "Two different numbers, side by side",
       "body": "The reading here is a 0–100 figure for the whole draft and a 0–100 figure for each paragraph. Turnitin's report gives a percentage. They come from different models reading for different purposes, so the numbers are not comparable: nothing here matches, reproduces or predicts Turnitin's score.",
+      "id": "two-numbers",
       "items": [
         {
-          "title": "Here",
-          "body": "A 0–100 reading for the whole draft and for every paragraph, each with the signals that moved it."
+          "body": "A 0–100 reading for the whole draft and for every paragraph, each with the signals that moved it.",
+          "title": "Here"
         },
         {
-          "title": "Turnitin",
-          "body": "A percentage for the submission as a whole, produced by its own model on the institution's run. From [Turnitin's own site](https://www.turnitin.com/), read on 20 December 2026."
+          "body": "A percentage for the submission as a whole, produced by its own model on the institution's run. From [Turnitin's own site](https://www.turnitin.com/), read on 20 December 2026.",
+          "title": "Turnitin"
         },
         {
-          "title": "Why they can differ either way",
-          "body": "A paragraph can read high here and low there, or the reverse. Neither number is a correction of the other, and a gap between them is not an error to be fixed."
+          "body": "A paragraph can read high here and low there, or the reverse. Neither number is a correction of the other, and a gap between them is not an error to be fixed.",
+          "title": "Why they can differ either way"
         }
-      ]
+      ],
+      "title": "Two different numbers, side by side"
     },
     {
-      "id": "what-the-check-does",
-      "title": "What this check does",
       "body": "Paste the draft or drop a .txt or .md file. The reading comes back in the browser, and no account is asked for.",
+      "id": "what-the-check-does",
       "items": [
         {
-          "title": "The whole text and every paragraph",
-          "body": "A reading for the draft as a whole and a number for each paragraph, so the risk is located rather than summarised."
+          "body": "A reading for the draft as a whole and a number for each paragraph, so the risk is located rather than summarised.",
+          "title": "The whole text and every paragraph"
         },
         {
-          "title": "The signals, in plain words",
-          "body": "Two or three signals behind each paragraph's number, named and tied to the passage that set them off."
+          "body": "Two or three signals behind each paragraph's number, named and tied to the passage that set them off.",
+          "title": "The signals, in plain words"
         },
         {
-          "title": "One suggested revision per paragraph",
-          "body": "A concrete edit for each paragraph, not a rewrite of the draft."
+          "body": "Each paragraph gets one concrete edit to try. You make the change and run it again yourself — nothing here hands back a finished piece of writing to submit.",
+          "title": "One edit to try, then you run it again"
         },
         {
-          "title": "A second run to compare",
-          "body": "Edit, then run the same draft again. The earlier numbers stay where you can see them, and the difference between the two runs is the result."
+          "body": "Edit, then run the same draft again. The earlier numbers stay where you can see them, and the difference between the two runs is the result.",
+          "title": "A second run to compare"
         }
-      ]
+      ],
+      "title": "What this check does"
     },
     {
-      "id": "what-it-cannot-do",
-      "title": "What this check cannot do",
       "body": "Three limits, stated once so nothing is expected of it that it cannot give.",
+      "id": "what-it-cannot-do",
       "items": [
         {
-          "title": "It cannot stand in for the institution's run",
-          "body": "It cannot reproduce Turnitin's percentage or predict what your institution's own check will return."
+          "body": "It cannot reproduce Turnitin's percentage or predict what your institution's own check will return.",
+          "title": "It cannot stand in for the institution's run"
         },
         {
-          "title": "It does not compare your draft against sources",
-          "body": "It reads how the writing sounds, not where the words came from, and it never matches your text against anything you read."
+          "body": "It reads how the writing sounds, not where the words came from, and it never matches your text against anything you read.",
+          "title": "It does not compare your draft against sources"
         },
         {
-          "title": "It is not built for instructors or institutions",
-          "body": "There is no class list, no batch upload and no report to hand to a department."
+          "body": "There is no class list, no batch upload and no report to hand to a department.",
+          "title": "It is not built for instructors or institutions"
         }
-      ]
+      ],
+      "title": "What this check cannot do"
     },
     {
-      "id": "when-it-is-not-enough",
-      "title": "When this check is not enough",
       "body": "The reading answers how a draft reads. Three situations want a different answer, and if your report has already come back flagged, open [when Turnitin flags your writing](/when-turnitin-flags-your-writing/) first.",
+      "id": "when-it-is-not-enough",
       "items": [
         {
-          "title": "The result that counts is the institution's submission",
-          "body": "That figure comes from their run. Use this check before you submit, and treat theirs as the one that stands."
+          "body": "That figure comes from their run. Use this check before you submit, and treat theirs as the one that stands.",
+          "title": "The result that counts is the institution's submission"
         },
         {
-          "title": "It has become a formal misconduct allegation",
-          "body": "Once a case is opened, a reading from this site is not evidence and not advice; the page linked above covers what to do."
+          "body": "Once a case is opened, a reading from this site is not evidence and not advice; the page linked above covers what to do.",
+          "title": "It has become a formal misconduct allegation"
         },
         {
-          "title": "You need source matching",
-          "body": "If the question is whether your words appear in a source, this check has nothing to say, because it never compares your draft against anything."
+          "body": "If the question is whether your words appear in a source, this check has nothing to say, because it never compares your draft against anything.",
+          "title": "You need source matching"
         }
-      ]
+      ],
+      "title": "When this check is not enough"
     },
     {
-      "id": "other-tools",
-      "title": "Other tools, as far as we have read them",
       "body": "Three tools are named on this page, and only because we have read their own pages. Each has a free tier with a limit of its own and a paid reading beyond it, and each markets its accuracy. No other tool is named here, there is no ranking, and no price for any of their plans appears on this page.",
+      "id": "other-tools",
       "items": [
         {
-          "title": "GPTZero",
-          "body": "A free tier with its own limit, and a paid reading beyond it. From [GPTZero's pricing page](https://gptzero.me/pricing), read on 20 December 2026."
+          "body": "A free tier with its own limit, and a paid reading beyond it. From [GPTZero's pricing page](https://gptzero.me/pricing), read on 20 December 2026.",
+          "title": "GPTZero"
         },
         {
-          "title": "ZeroGPT",
-          "body": "A free tier with its own limit, and a paid reading beyond it. From [ZeroGPT's pricing page](https://www.zerogpt.com/pricing), read on 20 December 2026."
+          "body": "A free tier with its own limit, and a paid reading beyond it. From [ZeroGPT's pricing page](https://www.zerogpt.com/pricing), read on 20 December 2026.",
+          "title": "ZeroGPT"
         },
         {
-          "title": "Scribbr",
-          "body": "A free tier capped by length, a paid reading beyond it, and paragraph-level feedback already, which is the part of this page's job it shares. From [Scribbr's AI detector page](https://www.scribbr.com/ai-detector/), read on 20 December 2026."
+          "body": "A free tier capped by length, a paid reading beyond it, and paragraph-level feedback already, which is the part of this page's job it shares. From [Scribbr's AI detector page](https://www.scribbr.com/ai-detector/), read on 20 December 2026.",
+          "title": "Scribbr"
         },
         {
-          "title": "Where this list stops",
-          "body": "Only these three are named because only these three have been read. Nothing here is about getting a draft past a detector."
+          "body": "Only these three are named because only these three have been read. Nothing here is about getting a draft past a detector.",
+          "title": "Where this list stops"
         }
-      ]
+      ],
+      "title": "Other tools, as far as we have read them"
     },
     {
-      "id": "next-step",
-      "title": "The next step",
       "body": "Run the reading on the draft you are about to submit, then keep those numbers in front of you. Edit the paragraphs with the highest readings first, run it again, and read the two runs side by side.",
+      "id": "next-step",
       "items": [
         {
-          "title": "The tool",
-          "body": "The reading runs on the [home page](/) with no account."
+          "body": "The reading runs on the [home page](/) with no account.",
+          "title": "The tool"
         },
         {
-          "title": "The price",
-          "body": "Nothing for the browser reading. The paid deep read, what it carries and what it is billed at are set out on the [pricing page](/pricing/)."
+          "body": "Nothing for the browser reading. The paid deep read, what it carries and what it is billed at are set out on the [pricing page](/pricing/).",
+          "title": "The price"
         },
         {
-          "title": "Kept current",
-          "body": "This page is re-read whenever Turnitin or one of the three named tools changes what it publishes, and the last read is dated at the foot of the page."
+          "body": "This page is re-read whenever Turnitin or one of the three named tools changes what it publishes, and the last read is dated at the foot of the page.",
+          "title": "Kept current"
         }
-      ]
+      ],
+      "title": "The next step"
     }
   ],
   "faq": [
