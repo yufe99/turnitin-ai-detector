@@ -1,0 +1,174 @@
+{
+  "title": "How to Lower Your Turnitin AI Score",
+  "description": "Use our free per-paragraph check to find paragraphs that score high, see the signals behind each number, try the suggested revision, and re-run to compare.",
+  "h1": "How to Lower Your Turnitin AI Score",
+  "heroText": "The way to lower a Turnitin AI score is not to swap synonyms or re-run the check until you like the answer. The way is to find the paragraphs that read as generated, see the signals that pushed each one up, and revise the substance behind them — the dates, names, sources, and claims that can be checked and can be wrong. Then run the check once more and keep the two runs side by side.",
+  "ctas": [
+    {
+      "label": "Check my draft paragraph by paragraph",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "My report already flags me",
+      "href": "/when-turnitin-flags-your-writing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "work-from-paragraphs",
+      "title": "Work from paragraphs, not the total",
+      "body": "The whole-file figure on your report is a roll-up. It flattens the shape of the risk into a single number. One paragraph can carry most of it while the rest read near zero, or the risk can be spread thinly everywhere — and the total looks the same either way. This check works the same way: it returns one 0–100 reading per paragraph, and the whole-file figure is only a summary of those readings.",
+      "items": [
+        {
+          "title": "One number hides the shape",
+          "body": "A paragraph that reads high carries a different kind of risk than many paragraphs reading slightly high. The total cannot tell them apart."
+        },
+        {
+          "title": "The paragraphs tell you where",
+          "body": "A total can only tell you to look. The per-paragraph readings tell you what to open."
+        },
+        {
+          "title": "Start with the highest",
+          "body": "Begin with the paragraphs that read highest. Those are the ones carrying the reading, and the ones where a revision will move the total the most."
+        }
+      ]
+    },
+    {
+      "id": "what-the-signals-mean",
+      "title": "What the signals mean",
+      "body": "Under every paragraph sit the two or three signals that pushed its reading up. Each signal is stated in plain words, next to the passage it came from, so you can read the sentence yourself and decide whether the description fits what you actually wrote.",
+      "items": [
+        {
+          "title": "A checkable fact is missing",
+          "body": "A date, name, or source is stated without the detail that lets a reader verify it. 'Studies have shown' is not a source."
+        },
+        {
+          "title": "The claim is stated too broadly",
+          "body": "A sentence that could be checked is written so generally it cannot be wrong. 'There are many factors' says nothing a reader can test."
+        },
+        {
+          "title": "The sentences run in uniform rhythm",
+          "body": "Several sentences of nearly identical length and structure in a row. A paragraph that varies its rhythm reads differently from one that does not."
+        },
+        {
+          "title": "The transition is a formula",
+          "body": "A generic connector used where a specific one would carry the argument. 'Furthermore' and 'Moreover' are formulas, not connections."
+        }
+      ]
+    },
+    {
+      "id": "what-to-revise",
+      "title": "What to change — and what not to",
+      "body": "Each high paragraph comes with one suggested revision to try. The suggested revision is not a synonym swap. It is a change to the substance — the part of the sentence that can be checked and can be wrong. A date, a name, a source, or a sentence that could be wrong moves the reading more than swapping one adjective for another ever will.",
+      "items": [
+        {
+          "title": "Fix the checkable fact",
+          "body": "If a date, name, or source is missing or wrong, that is the thing to fix. A paragraph with a correct date and a named source reads differently from one with neither."
+        },
+        {
+          "title": "Add the specificity",
+          "body": "A sentence that states a claim without support gets the support: the study, the figure, the case, the name."
+        },
+        {
+          "title": "Keep your voice",
+          "body": "The suggestion never asks you to write in a generic way. It asks you to say what you actually mean, in the order you actually thought it."
+        },
+        {
+          "title": "Do not just swap words",
+          "body": "Swapping 'important' for 'crucial' changes nothing a reader can verify. The reading moves when the content moves."
+        }
+      ]
+    },
+    {
+      "id": "rerun-and-compare",
+      "title": "Re-run and compare",
+      "body": "After editing, run the check once more. Keep the two runs side by side. The difference between them is the result — not either number on its own. This is not 'run it again until you like the answer.' Re-running without editing only re-reads the same text.",
+      "items": [
+        {
+          "title": "The first run is the baseline",
+          "body": "Keep it open. Every later run is compared against it."
+        },
+        {
+          "title": "The second run shows the change",
+          "body": "A paragraph that moved tells you your edit did something. A paragraph that did not move tells you the edit was not the thing the reading was responding to."
+        },
+        {
+          "title": "Compare the signals, not just the readings",
+          "body": "If the signals that were present are gone, the paragraph changed in the way that matters. If they are still there, the edit missed them."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example",
+      "body": "Here is a paragraph as pasted, the reading it returns, the signals it shows, and the suggested revision. The point is the shape of the output, not a specific score.",
+      "items": [
+        {
+          "title": "The input",
+          "body": "\"Studies have shown that social media has an impact on academic performance. Furthermore, it is important to note that this effect is not the same for all students. Moreover, more research is needed in this area.\""
+        },
+        {
+          "title": "The reading and its signals",
+          "body": "The check returns one reading for this paragraph, in the high band, with three signals: the source is unnamed ('studies have shown' names no researcher, year, or journal); two sentences open with the formulaic transitions 'Furthermore' and 'Moreover'; and all three sentences run to nearly the same length."
+        },
+        {
+          "title": "The suggested revision",
+          "body": "Name the study you read, give the year, and state what it found and what it could not show. Let the specific finding carry the sentence instead of a generic connector."
+        },
+        {
+          "title": "The likely mistake",
+          "body": "The likely mistake is to swap 'important' for 'crucial' and re-run. That does nothing to the signals, because the signals are about the substance — the missing name, the formulaic transition, the uniform rhythm — not about the adjectives."
+        },
+        {
+          "title": "The re-run",
+          "body": "After applying the suggested revision, run the check again and keep the two runs side by side. The three signals are gone, and the paragraph reads lower."
+        }
+      ]
+    },
+    {
+      "id": "not-the-turnitin-percentage",
+      "title": "This reading is not Turnitin's percentage",
+      "body": "This check is a separate reading of the same signals, made by this site. It is not Turnitin's percentage and it does not promise one. Turnitin's figure is its own model's estimate, built from its own segments and judged by its own thresholds, and Turnitin describes it as an estimate from a model, not a measurement ([Turnitin's own site](https://www.turnitin.com/), read on 20 December 2026). A separate reading of the same signals tells you what to revise. It cannot tell you what Turnitin's model will say.",
+      "items": [
+        {
+          "title": "Different model, different number",
+          "body": "This reading comes from this site's check. Turnitin's comes from Turnitin's model. Neither predicts the other."
+        },
+        {
+          "title": "What it is for",
+          "body": "The reading shows which paragraphs carry the signals and what those signals are, so you can revise with a reason rather than a guess."
+        },
+        {
+          "title": "What it is not for",
+          "body": "It is not a prediction, a guarantee, or a substitute for Turnitin's report. It is a tool for deciding what to edit."
+        }
+      ]
+    },
+    {
+      "id": "where-to-go-next",
+      "title": "Where to go next",
+      "body": "With the paragraphs revised and the two runs compared, you know what moved and what did not.",
+      "items": [
+        {
+          "title": "Understand the number on your report",
+          "body": "[What does a Turnitin AI percentage actually mean?](/what-does-turnitin-ai-percentage-mean/) explains the figure itself: what it covers, how it is built, and what it cannot tell you."
+        },
+        {
+          "title": "If your report has already flagged you",
+          "body": "[When Turnitin flags your writing](/when-turnitin-flags-your-writing/) covers what to do next: what to keep, what to say, and how to explain the draft you actually wrote."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What if I didn't use AI but a paragraph reads high?",
+      "answer": "The reading describes how the text sounds to a model, not who wrote it. A human-written paragraph can read high if it carries the same signals — an unnamed source, a formulaic transition, a uniform rhythm. That is why the signals matter more than the number, and why the suggested revision is about the substance, not about authorship."
+    },
+    {
+      "question": "Will this actually lower my Turnitin score?",
+      "answer": "This check shows what to revise based on the same signals Turnitin's model reads. If the signals are what pushed Turnitin's figure up, revising them may move it. But this check is not Turnitin's model, and it cannot promise what Turnitin's percentage will be. The reading tells you where to look, not what the report will say."
+    }
+  ]
+}

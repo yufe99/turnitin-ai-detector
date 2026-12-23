@@ -240,6 +240,17 @@
       "navLabel": "AI percentage meaning",
       "lastModified": "2026-12-20",
       "canonical": "/what-does-turnitin-ai-percentage-mean/"
+    },
+    {
+      "path": "/how-to-lower-turnitin-ai-score/",
+      "contentKey": "how-to-lower-turnitin-ai-score",
+      "role": "guide",
+      "title": "How to Lower Your Turnitin AI Score",
+      "description": "Use our free per-paragraph check to find paragraphs that score high, see the signals behind each number, try the suggested revision, and re-run to compare.",
+      "index": true,
+      "navLabel": "How to lower your score",
+      "lastModified": "2026-12-23",
+      "canonical": "/how-to-lower-turnitin-ai-score/"
     }
   ],
   "nav": [
@@ -262,6 +273,10 @@
     {
       "label": "AI percentage meaning",
       "href": "/what-does-turnitin-ai-percentage-mean/"
+    },
+    {
+      "label": "How to lower your score",
+      "href": "/how-to-lower-turnitin-ai-score/"
     }
   ],
   "navGroups": [],

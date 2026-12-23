@@ -55,6 +55,7 @@ export function PercentageMeaningPage({ route, content, config }: NativeRoutePro
           <RelatedPages
             title="Read next"
             links={[
+              { href: "/how-to-lower-turnitin-ai-score/", label: "How to lower your Turnitin AI score" },
               { href: "/when-turnitin-flags-your-writing/", label: "Turnitin flagged your writing as AI?" },
               {
                 href: "/closest-free-ai-detector-to-turnitin/",

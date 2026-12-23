@@ -8,6 +8,7 @@ import { HomePage } from "./HomePage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { FlaggedPage } from "./FlaggedPage";
+import { LowerScorePage } from "./LowerScorePage";
 import { PercentageMeaningPage } from "./PercentageMeaningPage";
 import { PricingPage } from "./PricingPage";
 import { PrivacyPage } from "./PrivacyPage";
@@ -36,5 +37,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/when-turnitin-flags-your-writing/": FlaggedPage,
   "/closest-free-ai-detector-to-turnitin/": TurnitinAlternativePage,
   "/what-does-turnitin-ai-percentage-mean/": PercentageMeaningPage,
+  "/how-to-lower-turnitin-ai-score/": LowerScorePage,
 };
 

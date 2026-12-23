@@ -51,6 +51,7 @@ export function FlaggedPage({ route, content, config }: NativeRouteProps) {
           <RelatedPages
             title="Where to go next"
             links={[
+              { href: "/how-to-lower-turnitin-ai-score/", label: "How to lower your Turnitin AI score" },
               { href: "/", label: "The draft checker on the homepage" },
               { href: "/pricing/", label: "Free and paid readings" },
               {
